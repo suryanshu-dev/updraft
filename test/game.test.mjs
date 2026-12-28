@@ -14,6 +14,8 @@ test('spelling, plurals, articles and typos', () => {
     ['superhero', 'Spider-Man', 'spiderman'], ['Disney', 'The Lion King', 'lion king'], ['Disney', 'WALL·E', 'wall e'], ['currency', 'krone', 'krona'],
     ['a bird', 'an owl', 'owl'], ['a fruit', 'chair', null], ['a fruit', '', null], ['a fruit', '!!', null], ['river', 'nlie', null], ['Shakespeare', "A Midsummer Night's Dream", 'midsummer nights dream'],
     ['a river', 'River Nile', 'nile'], ['a river', 'Yalu', 'yalu'], ['a tree', 'oak tree', 'oak'], ['a bird', 'baby penguin', 'penguin'], ['US state', 'South Virginia', null], ['painter', 'Vincent van Gogh', 'van gogh'], ['a spice', 'dalchini', 'cinnamon'],
+    ['cricketer', 'Kohli', 'virat kohli'], ['programming', 'C++', 'c++'], ['programming', 'c', 'c'], ['programming', 'C#', 'c#'], ['a country', 'USA', 'usa'], ['a country', 'the UK', 'uk'], ['with wings', 'sparrow', 'sparrow'], ['a country', 'London', null],
+    ['a river', 'chair', null], ['footballer', 'chair', null],
     ['capital city', 'Tokyo', null], ['Disney', 'Shrek', null], ['an insect', 'spider', null],
   ]) assert.equal(name(ask, text), want, text)
 })
@@ -33,6 +35,6 @@ test('a flight has six different prompts and skips recent ones', () => {
     const legs = deal(seen).map(q => q.ask)
     assert.equal(new Set(legs).size, ROUNDS)
     assert.ok(legs.every(a => !seen.includes(a)))
-    seen = [...legs, ...seen].slice(0, 30)
+    seen = [...legs, ...seen].slice(0, 60)
   }
 })

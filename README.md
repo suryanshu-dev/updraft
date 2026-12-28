@@ -9,7 +9,7 @@ npm install && npm run build   # rebuild docs/index.html (and a copy in dist/)
 npm test                       # answer matching, scoring and dealing
 ```
 
-- `src/prompts.js`: the questions and their best-known answers, obvious to rare.
+- `src/prompts.js` and `src/new.js`: the questions and their best-known answers, obvious to rare.
 - `src/more.js`: thousands more accepted answers and other names for them. Add missing answers here.
 - `src/wiki.json`: well-known names from [Wikidata](https://www.wikidata.org) (CC0), collected by `npm run answers`.
 - `src/game.js`: matching, scoring, dealing. `src/sky.js`: the scene. `src/main.js`: the screens.

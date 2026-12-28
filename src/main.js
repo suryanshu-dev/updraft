@@ -54,7 +54,7 @@ function home() {
 }
 
 async function start() {
-  legs = deal(stats.seen); stats.seen = [...legs.map(p => p.ask), ...stats.seen].slice(0, 30); save()
+  legs = deal(stats.seen); stats.seen = [...legs.map(p => p.ask), ...stats.seen].slice(0, 60); save()
   turn = 0; log = []; sky.go(0, 900)
   ask()
 }
