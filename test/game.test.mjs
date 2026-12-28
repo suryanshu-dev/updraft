@@ -13,6 +13,8 @@ test('spelling, plurals, articles and typos', () => {
     ['a fruit', 'Mangoes', 'mango'], ['a fruit', 'strawberries', 'strawberry'], ['a fruit', 'pinapple', 'pineapple'], ['a fruit', 'chiku', 'sapodilla'],
     ['superhero', 'Spider-Man', 'spiderman'], ['Disney', 'The Lion King', 'lion king'], ['Disney', 'WALL·E', 'wall e'], ['currency', 'krone', 'krona'],
     ['a bird', 'an owl', 'owl'], ['a fruit', 'chair', null], ['a fruit', '', null], ['a fruit', '!!', null], ['river', 'nlie', null], ['Shakespeare', "A Midsummer Night's Dream", 'midsummer nights dream'],
+    ['a river', 'River Nile', 'nile'], ['a river', 'Yalu', 'yalu'], ['a tree', 'oak tree', 'oak'], ['a bird', 'baby penguin', 'penguin'], ['US state', 'South Virginia', null], ['painter', 'Vincent van Gogh', 'van gogh'], ['a spice', 'dalchini', 'cinnamon'],
+    ['capital city', 'Tokyo', null], ['Disney', 'Shrek', null], ['an insect', 'spider', null],
   ]) assert.equal(name(ask, text), want, text)
 })
 test('six rarest answers reach the top', () => {

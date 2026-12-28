@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "answers": "node scripts/fetch-answers.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test"
   },
