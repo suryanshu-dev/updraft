@@ -1,0 +1,15 @@
+{
+  "name": "updraft",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@fontsource/alfa-slab-one": "^6.0.1",
+    "@fontsource/zilla-slab": "^6.0.0",
+    "esbuild": "^0.28.2"
+  }
+}
