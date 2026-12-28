@@ -20,8 +20,9 @@ const core = (s, extra) => { const all = plain(s).split(' '), left = all.filter(
 const more = MORE.trim().split('\n').map(l => l.replace(/ \|$/, '').split(' | '))
 // Questions whose answers include everything from another list.
 const SHARED = {
-  'with wings': ['a bird', 'an insect', 'aircraft'], 'people collect': ['gemstone', 'musical instrument', 'a toy', 'you can wear'], 'to the beach': ['you can wear', 'a toy'],
-  'in a kitchen': ['household appliance', 'a spice', 'a vegetable', 'a fruit'], 'ice cream': ['a fruit', 'a dessert'], 'pizza topping': ['type of cheese', 'a vegetable'], 'breakfast food': ['a fruit', 'a dessert'],
+  'with wings': ['a bird', 'an insect', 'aircraft'], 'people collect': ['everyday things', 'gemstone', 'musical instrument', 'a toy', 'you can wear'], 'to the beach': ['everyday things', 'you can wear', 'a toy'],
+  'in a kitchen': ['everyday things', 'you can wear', 'household appliance', 'a spice', 'a vegetable', 'a fruit', 'breakfast food', 'type of cheese', 'pasta shape', 'cold drink', 'a dessert'], 'ice cream': ['a fruit', 'a dessert'], 'pizza topping': ['type of cheese', 'a vegetable'], 'breakfast food': ['a fruit', 'a dessert'],
+  'in a bathroom': ['everyday things', 'you can wear', 'a toy', 'household appliance'], 'in a classroom': ['everyday things', 'you can wear', 'a toy', 'musical instrument', 'a fruit'], 'is yellow': ['you can wear', 'a toy'],
 }
 const PEOPLE = /singer|actor|footballer|cricketer|scientist|author|president/
 const LINES = [...RAW.trim().split('\n'), ...NEW.trim().split('\n')].map(l => l.split(' | '))
@@ -31,11 +32,11 @@ const parse = list => (list ?? '').split(', ').filter(Boolean).map(e => e.split(
 
 // Everything known for a question, or for a wiki list no question uses.
 function gather(ask) {
-  const [, list] = LINES.find(l => l[0].includes(ask)) ?? [], [, common, rare] = more.find(m => ask.includes(m[0])) ?? []
+  const [, list] = LINES.find(l => l[0].includes(ask)) ?? [], rows = more.filter(m => ask.includes(m[0])), join = n => rows.map(m => m[n]).filter(Boolean).join(', ')
   const topic = new Set(plain(ask).split(' ').map(single))
   // Skips the topic itself ("bird").
   const wiki = (WIKI[longest(Object.keys(WIKI), ask)] ?? []).filter(([n]) => tidy(n) && !plain(n).split(' ').every(w => topic.has(single(w))))
-  return { list: parse(list), common: parse(common), rare: parse(rare), wiki }
+  return { list: parse(list), common: parse(join(1)), rare: parse(join(2)), wiki }
 }
 
 function build(ask) {
