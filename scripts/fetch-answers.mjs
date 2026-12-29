@@ -1,6 +1,9 @@
 // Collects well-known answers from Wikidata (CC0, through the QLever mirror) into src/wiki.json, most famous first. Run with `npm run answers`, or add question keys to refresh only those.
 // Fame is the number of Wikipedia languages that cover the thing; `min` drops the obscure ones.
-import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { DROP, good, RUDE } from './clean.mjs'
+// Below 1, less famous names count too. grow.mjs lowers it step by step.
+const FAME = Number(process.env.FAME ?? 1)
 const is = (...q) => `VALUES ?c { ${q.map(x => 'wd:' + x).join(' ')} } ?i wdt:P31 ?c.`
 const kind = (...q) => `VALUES ?c { ${q.map(x => 'wd:' + x).join(' ')} } ?i wdt:P31/wdt:P279* ?c.`
 const sub = q => `?i wdt:P279* wd:${q}.`
@@ -30,19 +33,16 @@ const wanted = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(JOB
 async function one(key) {
   const [what, min, about] = JOBS[key], latin = what.includes('?latin')
   const query = `PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wikibase: <http://wikiba.se/ontology#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> PREFIX schema: <http://schema.org/> PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-SELECT ?i ?l ?n ${about ? '(SAMPLE(?d) AS ?about)' : ''} ${latin ? '(SAMPLE(?latin) AS ?sci)' : ''} (GROUP_CONCAT(DISTINCT ?a; separator="|") AS ?as) WHERE { ${what} ?i wikibase:sitelinks ?n. FILTER(?n >= ${min}) ?i rdfs:label ?l. FILTER(LANG(?l) = "en") ${about ? '?i schema:description ?d. FILTER(LANG(?d) = "en")' : ''} OPTIONAL { ?i skos:altLabel ?a. FILTER(LANG(?a) = "en") } } GROUP BY ?i ?l ?n ORDER BY DESC(?n) LIMIT 1500`
+SELECT ?i ?l ?n ${about ? '(SAMPLE(?d) AS ?about)' : ''} ${latin ? '(SAMPLE(?latin) AS ?sci)' : ''} (GROUP_CONCAT(DISTINCT ?a; separator="|") AS ?as) WHERE { ${what} ?i wikibase:sitelinks ?n. FILTER(?n >= ${Math.max(2, Math.round(min * FAME))}) ?i rdfs:label ?l. FILTER(LANG(?l) = "en") ${about ? '?i schema:description ?d. FILTER(LANG(?d) = "en")' : ''} OPTIONAL { ?i skos:altLabel ?a. FILTER(LANG(?a) = "en") } } GROUP BY ?i ?l ?n ORDER BY DESC(?n) LIMIT ${FAME < 1 ? 4000 : 1500}`
   const r = await fetch('https://qlever.dev/api/wikidata', { method: 'POST', headers: { accept: 'application/sparql-results+json', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'answer-list-builder/1.0' }, body: new URLSearchParams({ query }), signal: AbortSignal.timeout(25000) })
   if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`)
   const rows = (await r.json()).results.bindings
-  old[key] = rows.filter(b => (!about || about.test(b.about.value.split(/[,;(]/)[0])) && (!latin || b.sci.value.toLowerCase() !== b.l.value.toLowerCase())).map(b => [b.l.value, ...(b.as?.value ?? '').split('|').filter(a => a && a.length > 2 && a.length < 32 && a !== b.sci?.value).slice(0, 8)])
+  const found = rows.filter(b => (!about || about.test(b.about.value.split(/[,;(]/)[0])) && (!latin || b.sci.value.toLowerCase() !== b.l.value.toLowerCase())).map(b => [b.l.value, ...(b.as?.value ?? '').split('|').filter(a => a && a.length > 2 && a.length < 32 && a !== b.sci?.value).slice(0, 8)])
+  if (FAME < 1 && found.length <= (old[key]?.length ?? 0)) return console.log(key, 'nothing new')
+  old[key] = found
   console.log(key, old[key].length, '|', old[key].slice(0, 6).map(x => x[0]).join(', '), '...', old[key].slice(-4).map(x => x[0]).join(', '))
 }
 for (const k of wanted) { try { await one(k) } catch (e) { console.log('FAILED', k, e.message) } await new Promise(r => setTimeout(r, 3000)) } // one at a time: the free service limits speed
-// Only names a player can type and the game will use: Latin letters, no codes (titles may have digits), and up to four other names each.
-const TITLES = /film|show|game|band|singer|app or|company|football|programming|airline|university|character/
-const good = (n, k) => TITLES.test(k) ? /^[\p{Script=Latin}\p{M}\d .,:!?+#/'’&·-]{2,40}$/u.test(n) && !/^\d+$/.test(n) : /^[\p{Script=Latin}\p{M} .,'’&·-]{3,33}$/u.test(n) && n !== n.toUpperCase()
-// Unsuitable for a party game, or not an answer.
-const DROP = /hitler|nazi|national socialist|rolf harris|savile|kevin spacey|bill cosby|weinstein|putin|stalin|\bsex\b(?! and the city| education| pistols)|dildo|vibrator|vagina|penis|butt plug|erotic|striptease|lap dance|bondage|concentration camp|^anti-|yellow peril|^pedophobia|grand prix|^art$|^(sport|football) in |^wikipedia:|baculum|erotophobia|sexophobi|love egg|genital|koteka/i
-const RUDE = /penis|\bsex\b(?! and the city| education| pistols)|foocubus|vibrator|nigg[ae]/i
 for (const k in old) old[k] = old[k].filter(([n]) => good(n, k) && !DROP.test(n)).map(([n, ...also]) => [n, ...also.filter(a => good(a, k) && !RUDE.test(a) && a.toLowerCase() !== n.toLowerCase()).slice(0, 4)])
-writeFileSync(file, JSON.stringify(old))
+writeFileSync(`${file.pathname}.tmp`, JSON.stringify(old))
+renameSync(`${file.pathname}.tmp`, file) // never leaves a half-written file

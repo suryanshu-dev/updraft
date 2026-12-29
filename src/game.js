@@ -1,3 +1,4 @@
+import GROWN from './grown.json' with { type: 'json' }
 import { MORE } from './more.js'
 import { NEW } from './new.js'
 import { RAW } from './prompts.js'
@@ -10,7 +11,7 @@ const MAX_KM = TOP_KM / ROUNDS
 
 export const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/\+/g, ' plus ').replace(/#/g, ' sharp ').replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^(a|an|the|some|my) (?=.)/, '')
 const single = s => s.replace(/ies$/, 'y').replace(/(ch|sh|x|ss|o)es$/, '$1').replace(/([^su])s$/, '$1')
-const tidy = s => single(plain(s)).replace(/ /g, '')
+export const tidy = s => single(plain(s)).replace(/ /g, '')
 
 // Words people add or leave out, such as "river Nile" or "oak tree". The question's own words are added to these.
 const EXTRA = 'mount mt mountain lake river tree flower dance dancing music breed dog bird fish shark cheese pasta sauce card game board movie film god goddess car motors plant spice powder flavour flavor ice cream colour color language juice drink bone gland machine electric fear being airlines airways fc afc'.split(' ')
@@ -24,7 +25,7 @@ const SHARED = {
   'in a kitchen': ['everyday things', 'you can wear', 'household appliance', 'a spice', 'a vegetable', 'a fruit', 'breakfast food', 'type of cheese', 'pasta shape', 'cold drink', 'a dessert'], 'ice cream': ['a fruit', 'a dessert'], 'pizza topping': ['type of cheese', 'a vegetable'], 'breakfast food': ['a fruit', 'a dessert'],
   'in a bathroom': ['everyday things', 'you can wear', 'a toy', 'household appliance'], 'in a classroom': ['everyday things', 'you can wear', 'a toy', 'musical instrument', 'a fruit'], 'is yellow': ['you can wear', 'a toy'],
 }
-const PEOPLE = /singer|actor|footballer|cricketer|scientist|author|president/
+const PEOPLE = /singer|actor|footballer|cricketer|scientist|author|president|philosopher|astronaut|composer|director|player|boxer|golfer|driver|rapper|guitarist|comedian|designer|architect|economist|explorer|photographer|swimmer/
 const LINES = [...RAW.trim().split('\n'), ...NEW.trim().split('\n')].map(l => l.split(' | '))
 const longest = (keys, ask) => keys.filter(k => ask.includes(k)).sort((a, b) => b.length - a.length)[0]
 const spread = (list, from, to) => list.map((forms, i) => [forms, from + (to - from) * i / Math.max(1, list.length - 1)])
@@ -40,8 +41,9 @@ function gather(ask) {
 }
 
 function build(ask) {
-  const { list, common, rare, wiki } = gather(ask), fresh = NEW.includes(`${ask} | `)
-  const shared = (SHARED[longest(Object.keys(SHARED), ask)] ?? []).map(gather)
+  // A grown question uses only its own list: "a fruit you peel" must not accept every fruit.
+  const own = GROWN.questions[ask], { list, common, rare, wiki } = own ? { list: own, common: [], rare: [], wiki: [] } : gather(ask), fresh = NEW.includes(`${ask} | `)
+  const shared = own ? [] : (SHARED[longest(Object.keys(SHARED), ask)] ?? []).map(gather)
   const extra = new Set([...plain(ask).split(' '), ...EXTRA].map(single))
   const names = [], rarity = [], keys = new Map(), grown = common.length || wiki.length, surname = ask.includes('painter')
   const add = ([forms, f], grouped, synonyms) => {
@@ -59,6 +61,7 @@ function build(ask) {
     spread([...o.list, ...o.common], .35, .65).forEach(e => add(e, true))
     spread([...o.rare, ...o.wiki], .5, .95).forEach(e => add(e, true, true))
   }
+  spread(GROWN.answers[ask] ?? [], .5, .95).forEach(e => add(e, true))
   const order = names.map((_, i) => i).sort((a, b) => rarity[a] - rarity[b]), place = []
   order.forEach((old, now) => { place[old] = now })
   for (const [k, i] of keys) keys.set(k, place[i])
@@ -70,7 +73,7 @@ function build(ask) {
 }
 
 // Each list is built when its question first comes up, so the page opens fast on phones.
-export const PROMPTS = LINES.map(([ask]) => {
+export const PROMPTS = [...LINES.map(l => l[0]), ...Object.keys(GROWN.questions)].map(ask => {
   let made
   const p = { ask }
   for (const k of ['extra', 'short', 'keys', 'names', 'rarity']) Object.defineProperty(p, k, { get: () => (made ??= build(ask))[k] })
@@ -99,7 +102,7 @@ export function match(prompt, text) {
   for (const [map, k] of [[prompt.keys, t], [prompt.keys, c], [prompt.short, t], [prompt.short, c]]) if (k && map.has(k)) return map.get(k)
   // "White dove" counts as a dove, except where a name means one exact thing ("south Virginia").
   const end = tidy(plain(text).split(' ').at(-1))
-  if (end !== t && !EXACT.test(prompt.ask) && prompt.keys.has(end)) return prompt.keys.get(end)
+  if (end !== t && !EXACT.test(prompt.ask) && !GROWN.questions[prompt.ask] && prompt.keys.has(end)) return prompt.keys.get(end)
   // A short word is close to many obscure names ("hello", "helios"), so it is only corrected to a well-known one.
   for (let most = 1; most <= (t.length >= 9 ? 2 : t.length >= 5 ? 1 : 0); most++) {
     let best = -1
