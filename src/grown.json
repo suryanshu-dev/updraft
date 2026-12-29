@@ -1,5 +1,2887 @@
 {
- "questions": {},
+ "questions": {
+  "Name something on a bed": [
+   [
+    "Duvet",
+    "Pierzyna",
+    "Continental quilt"
+   ],
+   [
+    "Waterbed",
+    "Arnott waterbed",
+    "Water mattress"
+   ],
+   [
+    "Mattress",
+    "Matress",
+    "Twin mattress",
+    "Foam mattress",
+    "Matrace"
+   ],
+   [
+    "Bed warmer",
+    "Warming pan"
+   ],
+   [
+    "Blanket",
+    "Blankie",
+    "Throw blanket",
+    "Decorative throw",
+    "Wool blankets"
+   ],
+   [
+    "Memory foam",
+    "Memory foam mattress",
+    "Temperfoam",
+    "Memory mattress",
+    "Visco-elastic foam"
+   ],
+   [
+    "Bed hangings",
+    "Bed curtains"
+   ],
+   [
+    "Bolster"
+   ],
+   [
+    "Sleeping bag",
+    "Halo sack",
+    "Slumber bag",
+    "Slumber sack",
+    "Fart sack"
+   ],
+   [
+    "Box-spring",
+    "Divan bed",
+    "Bedspring"
+   ],
+   [
+    "Kantha",
+    "Kantha embroidery"
+   ],
+   [
+    "Bed sheet",
+    "Sheeting",
+    "Fitted sheet",
+    "Stretch sheet",
+    "Contour sheet"
+   ],
+   [
+    "Tick mattress",
+    "Featherbed",
+    "Palliasse",
+    "Bed tick"
+   ],
+   [
+    "Nightstand",
+    "Bedside table",
+    "Bedside cabinet",
+    "Night table"
+   ],
+   [
+    "Cowboy bedroll",
+    "Bedroll"
+   ],
+   [
+    "Blanket fort",
+    "Couch fort",
+    "Pillow fort",
+    "Blanket tent"
+   ],
+   [
+    "Duvet cover"
+   ],
+   [
+    "Nakshi kantha"
+   ],
+   [
+    "Futon dryer"
+   ],
+   [
+    "Mattress pad",
+    "Mattress topper"
+   ],
+   [
+    "Mattress protector",
+    "Underpad",
+    "Mattress cover"
+   ],
+   [
+    "Possum-skin cloak",
+    "Possum cloak",
+    "Possum skin coat"
+   ],
+   [
+    "Petate"
+   ],
+   [
+    "Bed skirt"
+   ],
+   [
+    "Solapuri chaddar"
+   ],
+   [
+    "Horsehair bed"
+   ],
+   [
+    "Ralli quilt",
+    "Rilli",
+    "Rilhi"
+   ],
+   [
+    "Razai"
+   ],
+   [
+    "Law label",
+    "Mattress tag",
+    "Matress tag",
+    "Pillow tag",
+    "Mattress label"
+   ],
+   [
+    "Bunkie board",
+    "Bunky board",
+    "Bunkey board"
+   ],
+   [
+    "Khes"
+   ],
+   [
+    "Draw sheet"
+   ],
+   [
+    "Godadi"
+   ],
+   [
+    "Sleeping bag liner",
+    "Silk liner"
+   ],
+   [
+    "Bed rug"
+   ],
+   [
+    "Stuffed article"
+   ],
+   [
+    "Performance bedding"
+   ]
+  ],
+  "Name something you see at Christmas": [
+   [
+    "Christmas tree",
+    "Holiday tree",
+    "Yule tree",
+    "Tree skirt"
+   ],
+   [
+    "Christmas pickle",
+    "Weihnachtsgurke"
+   ],
+   [
+    "Nativity scene",
+    "Christmas crib",
+    "Presepe",
+    "Presepio",
+    "Cresh"
+   ],
+   [
+    "Nutcracker doll",
+    "Christmas nutcracker"
+   ],
+   [
+    "Christmas lights",
+    "Fairy lights",
+    "Christmas tree lights",
+    "Twinkle lights",
+    "Mini lights"
+   ],
+   [
+    "Tinsel",
+    "Lametta",
+    "Tinsil"
+   ],
+   [
+    "Christmas ornament",
+    "Ornament ball",
+    "Christmas tree ball",
+    "Christmas bauble",
+    "Christmas ball"
+   ],
+   [
+    "Snow globe",
+    "Snowdomes",
+    "Waterglobe",
+    "Snow shaker",
+    "Rainglobes"
+   ],
+   [
+    "Christmas pyramid",
+    "Weihnachtspyramide"
+   ],
+   [
+    "Moravian star",
+    "Herrnhut star"
+   ],
+   [
+    "Wreath",
+    "Christmas reef",
+    "Anadem",
+    "Wreath laying ceremony"
+   ],
+   [
+    "Bubble light"
+   ],
+   [
+    "Jingle bell",
+    "Sleigh bell"
+   ],
+   [
+    "Parol",
+    "Parul sampernandu"
+   ],
+   [
+    "Garland",
+    "Daisy garland"
+   ],
+   [
+    "Chrismon tree",
+    "Christmon tree"
+   ],
+   [
+    "Tree-topper",
+    "Christmas finial"
+   ],
+   [
+    "Fake snow",
+    "Spray snow",
+    "Spray-on snow"
+   ],
+   [
+    "Didukh"
+   ],
+   [
+    "Szaloncukor"
+   ],
+   [
+    "Podłaźniczka",
+    "Polazňička",
+    "Podlazniczka"
+   ],
+   [
+    "Angel chimes",
+    "Ringing tree",
+    "Zvonící stromek"
+   ],
+   [
+    "Schwibbogen",
+    "Candle arches",
+    "Candle bridge"
+   ],
+   [
+    "Räuchermann",
+    "Räuchermänner",
+    "Räuchermännchen",
+    "Räuchermännel",
+    "Smoking figures"
+   ],
+   [
+    "Christmas village",
+    "Christmas putz",
+    "Lemax"
+   ],
+   [
+    "Kraków szopka",
+    "Szopka"
+   ],
+   [
+    "Froebel star",
+    "Advent star",
+    "Danish star",
+    "German star",
+    "Nordic star"
+   ],
+   [
+    "Kissing bough"
+   ],
+   [
+    "Straw mobile",
+    "Himmeli",
+    "Šiaudinukai",
+    "Puzuris"
+   ],
+   [
+    "Hanging of the greens"
+   ],
+   [
+    "Christmas angels"
+   ],
+   [
+    "Illumination"
+   ],
+   [
+    "Weihnachtsberg"
+   ],
+   [
+    "Twinkle bulb"
+   ],
+   [
+    "Spanbaum",
+    "Spanbäume"
+   ],
+   [
+    "Miner's figure",
+    "Miners' figurines"
+   ],
+   [
+    "Christmas wreath"
+   ]
+  ],
+  "Name something you find in a garden": [
+   [
+    "Billhook",
+    "Serpette",
+    "Spar hook"
+   ],
+   [
+    "Fleur-de-lis",
+    "Fleur-de-lys",
+    "Fleurs-de-lis",
+    "Fleurs-de-lys",
+    "Fleur-de-luce"
+   ],
+   [
+    "Labyrinth",
+    "Labrynth",
+    "Labryinths",
+    "Labyrinthine",
+    "Prayer labyrinth"
+   ],
+   [
+    "Swimming pool",
+    "Paddling pool",
+    "Natatoria",
+    "Natatorium",
+    "Wading pool"
+   ],
+   [
+    "Barbecue",
+    "Barbecuing",
+    "Barbeque",
+    "Barbequed",
+    "Barbicoa"
+   ],
+   [
+    "Earth auger",
+    "Ice auger",
+    "Post hole auger",
+    "Earth drill"
+   ],
+   [
+    "Chainsaw",
+    "Motor saw",
+    "History of the chainsaw",
+    "Hydraulic chainsaw"
+   ],
+   [
+    "Obelisk",
+    "Obelisque",
+    "Tekhenu"
+   ],
+   [
+    "Scythe"
+   ],
+   [
+    "Sling blade",
+    "Brush hook",
+    "Kaiser blade",
+    "Bush-ax",
+    "Brush-ax"
+   ],
+   [
+    "Mattock",
+    "Cutter mattock",
+    "Pick mattock",
+    "Grub axe",
+    "Grub hoe"
+   ],
+   [
+    "Cast iron",
+    "Chilled casting",
+    "White cast iron",
+    "White iron"
+   ],
+   [
+    "Ha-ha",
+    "Sunken fence",
+    "Sunk fence",
+    "Blind fence",
+    "Ditch and fence"
+   ],
+   [
+    "Machete",
+    "Matchet",
+    "Machet",
+    "Macheted",
+    "Machette"
+   ],
+   [
+    "Axe",
+    "Fire axe",
+    "Fireman's axe",
+    "Firefighter's axe",
+    "Hammer axe"
+   ],
+   [
+    "Greenhouse",
+    "Indoor garden",
+    "Solar greenhouse",
+    "Greenhouse technology",
+    "Stove-house"
+   ],
+   [
+    "Ashlar",
+    "Mason's drag",
+    "Ashler",
+    "Ashlarling",
+    "Cut stone"
+   ],
+   [
+    "Gazebo",
+    "Gazeebo",
+    "Gazibo",
+    "Gazeboo",
+    "Holhuashi"
+   ],
+   [
+    "Hot tub",
+    "Whirlpool bath",
+    "Soaking tub",
+    "Hot tub heater",
+    "History of the hot tub"
+   ],
+   [
+    "Hoe",
+    "Pacul",
+    "Agricultural hoe",
+    "Farm hoe",
+    "Dutch hoe"
+   ],
+   [
+    "Pergola"
+   ],
+   [
+    "Hedge",
+    "Hedgerow",
+    "Hedgerow removal",
+    "Quickset hedge",
+    "Live fencing"
+   ],
+   [
+    "Kunai",
+    "Kunai knife",
+    "Long kunai"
+   ],
+   [
+    "Desire path",
+    "Social trail",
+    "Desire lines",
+    "Paving the cowpaths",
+    "Pave the cowpaths"
+   ],
+   [
+    "Lighting",
+    "Lighting equipment",
+    "Illuminating",
+    "Uses of lighting",
+    "Artificial light"
+   ],
+   [
+    "Pickaxe",
+    "Pickax",
+    "Pickaxe handle",
+    "Pickhandle",
+    "Miner's pick"
+   ],
+   [
+    "Corbel",
+    "Corbelling",
+    "Corbelled",
+    "Corbel-table",
+    "Corbellus"
+   ],
+   [
+    "Baluster",
+    "Balluster",
+    "Baluster-shaft",
+    "Baluster-side",
+    "Balustrade"
+   ],
+   [
+    "Trowel",
+    "Garden trowel",
+    "Pointing trowel"
+   ],
+   [
+    "Deck",
+    "Decking",
+    "Timber decking",
+    "Roof deck",
+    "Wood deck"
+   ],
+   [
+    "Pavilion",
+    "Pavilion, casino",
+    "Pavillion",
+    "Picnic shelter"
+   ],
+   [
+    "Maze",
+    "Rat maze",
+    "Lab maze"
+   ],
+   [
+    "Stairs",
+    "Flight of stairs",
+    "Spiral stairs",
+    "Stair riser",
+    "Scale-and-platt"
+   ],
+   [
+    "Grove",
+    "Mango grove",
+    "Grove of trees",
+    "Tree grove",
+    "Lundr"
+   ],
+   [
+    "Spade",
+    "Spading"
+   ],
+   [
+    "Nymphaeum",
+    "Nympheum",
+    "Nymphæum"
+   ],
+   [
+    "Kitchen garden",
+    "Potager garden",
+    "Kailyard",
+    "Herb garden",
+    "Vegetable garden"
+   ],
+   [
+    "Lawn",
+    "Lawn care",
+    "Lawn grass",
+    "Lawn and turf grasses",
+    "Yard work"
+   ],
+   [
+    "Lawn mower",
+    "Lawn mowing",
+    "Hover mower",
+    "Lawnmover",
+    "Mini-tractor"
+   ],
+   [
+    "Wheelbarrow",
+    "Monotroch",
+    "Wheelbarrel",
+    "Chinese wheelbarrow"
+   ],
+   [
+    "Tree house",
+    "Tree fort",
+    "Children's den",
+    "Treeshed"
+   ],
+   [
+    "Patio",
+    "Patio garden",
+    "Padio installer",
+    "Patio installer",
+    "Patio cover"
+   ],
+   [
+    "Dry stone",
+    "Dry stone wall",
+    "Dry-stone hedge",
+    "Dry-stone dyke",
+    "Rock fence"
+   ],
+   [
+    "Flagstone"
+   ],
+   [
+    "Gate",
+    "Main gate",
+    "Racing gate",
+    "Race gates"
+   ],
+   [
+    "Shed",
+    "Garden shed",
+    "Toolshed",
+    "Woodshed",
+    "Woodshed treatment"
+   ],
+   [
+    "Exedra",
+    "Exedrae",
+    "Exhedra"
+   ],
+   [
+    "Shovel",
+    "Hand shovel"
+   ],
+   [
+    "Hori hori",
+    "Soil knife",
+    "Weeding knife"
+   ],
+   [
+    "Blowtorch",
+    "Oxy-gas",
+    "Flame gun",
+    "Blow lamp",
+    "Blast burner"
+   ],
+   [
+    "Reflecting pool",
+    "Reflection pool",
+    "Reflecting pond",
+    "Reflective pool"
+   ],
+   [
+    "Trellis",
+    "Trellises",
+    "Garden trellis",
+    "Trellis lattice",
+    "Trelliswork"
+   ],
+   [
+    "Tap",
+    "Faucet",
+    "Gas tap",
+    "Spigot",
+    "Bibcock"
+   ],
+   [
+    "Pleaching",
+    "Plashing",
+    "Pleach",
+    "Pleached"
+   ],
+   [
+    "Balcony",
+    "Upstairs balcony",
+    "Maltese balcony"
+   ],
+   [
+    "Summer house",
+    "Summer home",
+    "Sommerhus",
+    "Sumarbústaður",
+    "Summer estate"
+   ],
+   [
+    "String trimmer",
+    "Lawn trimmer",
+    "Line trimmer",
+    "Weed wacker",
+    "Weedeater"
+   ],
+   [
+    "Boulder",
+    "Bowlder"
+   ],
+   [
+    "Parterre",
+    "Parterre garden",
+    "Parterres en broderie",
+    "Parterre en broderie",
+    "Broderies"
+   ],
+   [
+    "Boardwalk",
+    "Duckboards"
+   ],
+   [
+    "Letter box",
+    "Mail box",
+    "Mailbo",
+    "Letter slot",
+    "Mail slot"
+   ],
+   [
+    "Cultivator",
+    "Rotary tiller",
+    "Rototiller",
+    "Power tiller",
+    "Cultivater"
+   ],
+   [
+    "Koi pond"
+   ],
+   [
+    "Kālua",
+    "Kalua pig",
+    "Hawaiian imu",
+    "Kalua pork"
+   ],
+   [
+    "Barbecue grill",
+    "Gas grill parts",
+    "Hybrid grill",
+    "Infrared grill",
+    "Gas grill"
+   ],
+   [
+    "Green roof",
+    "Turf roof",
+    "Grass roof",
+    "Brown roof",
+    "Living roof"
+   ],
+   [
+    "Fire pit",
+    "Fire ring",
+    "Dakota fire pit",
+    "Hearth pit",
+    "Dakota fire hole"
+   ],
+   [
+    "Chashitsu",
+    "Japanese teahouse",
+    "Japanese tea room"
+   ],
+   [
+    "Avenue",
+    "Allée",
+    "Tree avenue"
+   ],
+   [
+    "Wicket gate",
+    "Wicket door"
+   ],
+   [
+    "Pitchfork",
+    "Manure fork",
+    "Dung fork",
+    "Pichfork"
+   ],
+   [
+    "Hedge maze",
+    "Garden maze"
+   ],
+   [
+    "Plunge pool",
+    "Waterfall lake",
+    "Plunge basin",
+    "Scour pool",
+    "Collection pool"
+   ],
+   [
+    "Rake",
+    "Garden rake",
+    "Rake garden",
+    "Pool leaf rake",
+    "Leaf rake"
+   ],
+   [
+    "Green wall",
+    "Vertical garden",
+    "Plant wall",
+    "Vertical gardening",
+    "Green façade"
+   ],
+   [
+    "Bird feeder",
+    "Hummingbird feeder",
+    "Bird table",
+    "Seed feeder",
+    "Feeding hopper"
+   ],
+   [
+    "Latticework"
+   ],
+   [
+    "Electric fence",
+    "Electric fencing",
+    "Electrified fence",
+    "Tumblewheel",
+    "Electronic fence"
+   ],
+   [
+    "Cabana"
+   ],
+   [
+    "Wood auger"
+   ],
+   [
+    "Pruning shears",
+    "Secateurs",
+    "Pruner",
+    "Garden shears",
+    "Hand pruners"
+   ],
+   [
+    "Carport"
+   ],
+   [
+    "Chimenea",
+    "Chimineas",
+    "Chimnea"
+   ],
+   [
+    "Portuguese pavement",
+    "Calçada",
+    "Portuguese sidewalk",
+    "Calsada"
+   ],
+   [
+    "Irrigation sprinkler",
+    "Micro-sprinkler",
+    "Underground sprinkler",
+    "Lawn sprinkler",
+    "Garden sprinkler"
+   ],
+   [
+    "Architectural lighting design",
+    "Architectural lighting",
+    "Photometric study",
+    "Lighting engineer",
+    "Architectural lighting designer"
+   ],
+   [
+    "Hedge trimmer",
+    "Hedge clipper",
+    "Hedge shears",
+    "Hedge trimming",
+    "Shrub trimmer"
+   ],
+   [
+    "Gloriette"
+   ],
+   [
+    "Roof lantern",
+    "Lantern roof"
+   ],
+   [
+    "Footbridge",
+    "Pedestrian overpass",
+    "Pedestrian bridge",
+    "Overcrossing",
+    "Bicycle bridge"
+   ],
+   [
+    "Pavers",
+    "Interlocking concrete pavers",
+    "Block paving",
+    "Paver base",
+    "Paving stone"
+   ],
+   [
+    "Leaf blower"
+   ],
+   [
+    "Garden hose",
+    "Hosepipe",
+    "Garden hose thread",
+    "Expandable hose"
+   ],
+   [
+    "Bench",
+    "Caning bench",
+    "Punishment bench",
+    "Park bench",
+    "Wooden bench"
+   ],
+   [
+    "Moon gate"
+   ],
+   [
+    "Woodchipper",
+    "Tree chipper",
+    "Flail chipper",
+    "Chippers",
+    "Wood shredder"
+   ],
+   [
+    "Rill",
+    "Rill erosion"
+   ],
+   [
+    "Digging stick",
+    "Yam stick"
+   ],
+   [
+    "Grating",
+    "Bar-type grating"
+   ],
+   [
+    "Footpath",
+    "Public footpath"
+   ],
+   [
+    "Driveway"
+   ],
+   [
+    "Bird bath"
+   ],
+   [
+    "Water garden",
+    "Water gardening",
+    "Aquatic garden",
+    "Backyard pond"
+   ],
+   [
+    "Sand fighter"
+   ],
+   [
+    "Tea garden"
+   ],
+   [
+    "Monopteros",
+    "Cyclostyle",
+    "Monopteral",
+    "Monopteron",
+    "Cyclostylar"
+   ],
+   [
+    "Ard",
+    "Scratch-ploughs",
+    "Scratch plow",
+    "Quadrangular ard",
+    "Triangular ard"
+   ],
+   [
+    "Outdoor cooking",
+    "Cooking on a campfire",
+    "Camp cooking",
+    "Campfire cooking",
+    "Outdoors cooking"
+   ],
+   [
+    "Garden pond",
+    "Swimming pond",
+    "Green swimming pool"
+   ],
+   [
+    "Rhubarb forcer",
+    "Rhubarb forcing",
+    "Forced rhubarb",
+    "Forcing rhubarb"
+   ],
+   [
+    "Watering can",
+    "Watering pot",
+    "Watering jug",
+    "Sprinkling can"
+   ],
+   [
+    "Handrail",
+    "Hand railing",
+    "Banister",
+    "Stair rail"
+   ],
+   [
+    "Sunlounger",
+    "Pool chair"
+   ],
+   [
+    "Deckchair",
+    "Re-arranging the deckchairs"
+   ],
+   [
+    "Garden fork",
+    "Potato fork",
+    "Spading fork",
+    "Graip",
+    "Digging fork"
+   ],
+   [
+    "Walkway",
+    "Walking way"
+   ],
+   [
+    "Garden railway",
+    "Garden railroad",
+    "Garden rail",
+    "Garden railroading",
+    "Garden trains"
+   ],
+   [
+    "Horno"
+   ],
+   [
+    "Ironwork",
+    "Ornamental ironwork",
+    "Ornamental metal"
+   ],
+   [
+    "Hardscape",
+    "Hardscaping"
+   ],
+   [
+    "Stepping stones",
+    "Step-stone bridges",
+    "Lepping stones"
+   ],
+   [
+    "Dibber",
+    "Dibble stick"
+   ],
+   [
+    "Knot garden",
+    "Knott garden"
+   ],
+   [
+    "Water feature",
+    "Solar water features",
+    "Aquatic feature"
+   ],
+   [
+    "Brushcutter",
+    "Brush saw",
+    "Gasoline goat",
+    "Clearing saw"
+   ],
+   [
+    "Garden furniture",
+    "Patio furniture",
+    "Outdoor furniture",
+    "Garden umbrellas",
+    "Patio set"
+   ],
+   [
+    "Agricultural fencing",
+    "Agicultural fencing",
+    "Hog wire",
+    "Horse fence",
+    "Deer fence"
+   ],
+   [
+    "Moon bridge",
+    "Drum bridge"
+   ],
+   [
+    "Container garden",
+    "Potted plant",
+    "Pot-bound",
+    "Container gardening",
+    "Pot plant"
+   ],
+   [
+    "Artificial waterfall",
+    "Indoor waterfall"
+   ],
+   [
+    "Natural swimming pool",
+    "Natural pool",
+    "Eco pool",
+    "Chemical-free pool"
+   ],
+   [
+    "Terrace garden",
+    "Garden terrace",
+    "Terraced garden"
+   ],
+   [
+    "Bosquet",
+    "Bosket"
+   ],
+   [
+    "Post hole digger",
+    "Post hole pincer",
+    "Clam shell digger",
+    "Post hole clamshell digger"
+   ],
+   [
+    "Turf maze",
+    "Turf labyrinth"
+   ],
+   [
+    "Fire basket"
+   ],
+   [
+    "Andalusian patio"
+   ],
+   [
+    "Duck pond",
+    "Duck house"
+   ],
+   [
+    "Window box"
+   ],
+   [
+    "Cornish hedge"
+   ],
+   [
+    "Cantera"
+   ],
+   [
+    "Patio heater"
+   ],
+   [
+    "Shade garden",
+    "Shade gardening"
+   ],
+   [
+    "Architectural sculpture",
+    "Architectural sculptor"
+   ],
+   [
+    "Stumpery"
+   ],
+   [
+    "Hypertufa"
+   ],
+   [
+    "Garden room"
+   ],
+   [
+    "Garden buildings"
+   ],
+   [
+    "Sussex trug",
+    "Trug"
+   ],
+   [
+    "Grain cradle",
+    "Cradle scythe"
+   ],
+   [
+    "Mammoty"
+   ],
+   [
+    "Loppers"
+   ],
+   [
+    "Riddle"
+   ],
+   [
+    "Broadfork",
+    "U-bar",
+    "Grelinette",
+    "U-fork"
+   ],
+   [
+    "Garden ornament",
+    "Lawn ornament",
+    "Lawn kitsch"
+   ],
+   [
+    "Post pounder",
+    "Post driver",
+    "Post knocker",
+    "Fence driver",
+    "Fence pounder"
+   ],
+   [
+    "Dethatcher",
+    "Dethatch",
+    "Lawn scarifier",
+    "Scarifier",
+    "Dethatching"
+   ],
+   [
+    "Jeux d'eau",
+    "Giochi d'acqua"
+   ],
+   [
+    "Foot plough",
+    "Cas-chrom",
+    "Foot plow",
+    "Cas-dhìreach",
+    "Cascrom"
+   ],
+   [
+    "Coa de jima"
+   ],
+   [
+    "Edger",
+    "Edge trimmer",
+    "Lawn edger",
+    "Gas lawn edger",
+    "Stick edger"
+   ],
+   [
+    "Landscape lighting",
+    "Outdoor lighting",
+    "Garden lighting",
+    "Bollard lighting",
+    "Garden lights"
+   ],
+   [
+    "Weeder",
+    "Fulcrum weeder",
+    "Weeding tool"
+   ],
+   [
+    "Grafter"
+   ],
+   [
+    "Herbaceous border",
+    "Perennial border"
+   ],
+   [
+    "Iron railing",
+    "Phantom railings",
+    "Cheshire railing",
+    "Iron fence"
+   ],
+   [
+    "Lawn aerator",
+    "Aerators",
+    "Aereator",
+    "Lawn aeration"
+   ],
+   [
+    "Sokha"
+   ],
+   [
+    "Chōzubachi",
+    "Chōdzu-bachi"
+   ],
+   [
+    "Wilderness",
+    "Garden wilderness",
+    "Wilderness garden"
+   ],
+   [
+    "Grass shears"
+   ],
+   [
+    "Zig-zag bridge"
+   ],
+   [
+    "Averruncator",
+    "Aberuncator",
+    "Averruncate"
+   ],
+   [
+    "Floater"
+   ],
+   [
+    "Park furniture"
+   ],
+   [
+    "Sylvan theater",
+    "Greenery theater",
+    "Open air stage",
+    "Sylvan theatre"
+   ],
+   [
+    "Kirpi"
+   ],
+   [
+    "Potting bench",
+    "Potting table"
+   ],
+   [
+    "Flower box"
+   ],
+   [
+    "Daisy grubber"
+   ],
+   [
+    "Sculpture trail",
+    "Sculpture walk",
+    "Art trail"
+   ],
+   [
+    "Lawn sweeper",
+    "Leaf sweeper",
+    "Leaf collector",
+    "Grass bagger",
+    "Lawn bagger"
+   ],
+   [
+    "Shade house"
+   ],
+   [
+    "Grillkota",
+    "Casa barbacoa",
+    "Scandinavian grillhouse"
+   ],
+   [
+    "Eyecatcher"
+   ],
+   [
+    "Berry-picking rake"
+   ],
+   [
+    "Khurpa"
+   ],
+   [
+    "Cable railing"
+   ],
+   [
+    "Garden sculpture",
+    "Garden statue"
+   ],
+   [
+    "Concrete landscape curbing",
+    "Concrete landscape edging"
+   ],
+   [
+    "Bat box"
+   ],
+   [
+    "Sally saw"
+   ],
+   [
+    "Processional walkway"
+   ],
+   [
+    "Mowing strip"
+   ],
+   [
+    "Yard light"
+   ],
+   [
+    "Grass stitcher"
+   ],
+   [
+    "Duck island"
+   ],
+   [
+    "Decked patio"
+   ]
+  ],
+  "Name something you find in a hospital": [
+   [
+    "Autoclave",
+    "Sterilizer",
+    "Steam sterilizer",
+    "Autoclaving",
+    "Autoclavation"
+   ],
+   [
+    "Cannula",
+    "Canula",
+    "Cannulation",
+    "Cannulae",
+    "Canulae"
+   ],
+   [
+    "Air purifier",
+    "Air purification",
+    "Air cleaners"
+   ],
+   [
+    "Cerebral shunt",
+    "Brain shunt",
+    "Cerebrospinal fluid shunts",
+    "Vp shunt",
+    "Ventriculoperitoneal shunt"
+   ],
+   [
+    "Feeding tube",
+    "Enteric feeding",
+    "Gastric feeding tube",
+    "Gastrostomy tube",
+    "Enteral feeding"
+   ],
+   [
+    "Hug machine",
+    "Squeeze machine",
+    "Hug box",
+    "Hugging machine"
+   ],
+   [
+    "Eyepatch",
+    "Pirate eye patch",
+    "Eye mask",
+    "Eyepad",
+    "Eye patching"
+   ],
+   [
+    "Cardiopulmonary bypass",
+    "Heart-lung machines",
+    "Lung machine",
+    "Cardiac pump",
+    "Artificial perfusion"
+   ],
+   [
+    "Free-electron laser",
+    "X-ray free-electron laser"
+   ],
+   [
+    "Hot water bottle",
+    "Yutanpo",
+    "Hot water bag"
+   ],
+   [
+    "Crutch",
+    "Lofstrand crutch",
+    "Forearm crutches"
+   ],
+   [
+    "Head mirror",
+    "Otolaryngologist's mirror"
+   ],
+   [
+    "Bedpan",
+    "Bedpan fracture",
+    "Fracture bedpan"
+   ],
+   [
+    "First aid kit",
+    "First aid pouch",
+    "First aid bag",
+    "First aid box",
+    "Medical kit"
+   ],
+   [
+    "Dielectric heating",
+    "Microwave heating",
+    "Radio-frequency heating",
+    "Dipole rotation",
+    "Electronic heating"
+   ],
+   [
+    "Airlock",
+    "Diver lock-out compartment"
+   ],
+   [
+    "Hospital bed",
+    "Gatch bed"
+   ],
+   [
+    "Heating pad",
+    "Microwavable heating pad",
+    "Hot pack",
+    "Zap pack",
+    "Thermo pad"
+   ],
+   [
+    "Defibrillator"
+   ],
+   [
+    "Air ioniser",
+    "Ionic breeze",
+    "Ionic filter",
+    "Air ionification",
+    "Negative ion generator"
+   ],
+   [
+    "Compression garment",
+    "Compression shorts",
+    "Compression tights",
+    "Male bra",
+    "Male brassiere"
+   ],
+   [
+    "Ice pack",
+    "Instant cold pack",
+    "Cold pack",
+    "Gel pack",
+    "Freezer gel"
+   ],
+   [
+    "Diathermy",
+    "Diathermia",
+    "Electric diathermy",
+    "Diathermy therapy",
+    "Shortwave diathermy"
+   ],
+   [
+    "Autoinjector",
+    "Pen injector"
+   ],
+   [
+    "Gastric intubation",
+    "Ng tube",
+    "Nasogastric aspiration",
+    "Nasogastric tube",
+    "Intubation, gastrointestinal"
+   ],
+   [
+    "Crash cart",
+    "Crash trolley",
+    "Code cart",
+    "Crash team",
+    "Resuscitation cart"
+   ],
+   [
+    "Durable medical equipment"
+   ],
+   [
+    "Fiberscope",
+    "Borescope",
+    "Fibrescope",
+    "Snake camera",
+    "Snake cam"
+   ],
+   [
+    "Birthing chair",
+    "Birth chair",
+    "Birth stool",
+    "Birthing stool"
+   ],
+   [
+    "Hyfrecator",
+    "Hyfrecation",
+    "Hyfrecate",
+    "Hyfrecated",
+    "Hyfrecating"
+   ],
+   [
+    "Bárány chair"
+   ],
+   [
+    "E-textiles",
+    "Smart shirt",
+    "Smart textiles",
+    "Smart fabrics",
+    "Electronic textile"
+   ],
+   [
+    "Argus retinal prosthesis"
+   ],
+   [
+    "Drug delivery",
+    "Drug delivery device",
+    "Controlled drug delivery",
+    "Therapeutic delivery",
+    "Novel drug delivery system"
+   ],
+   [
+    "Dental instrument",
+    "Dental tools",
+    "Dental armamentarium",
+    "Dental equipment",
+    "Instruments used in dentistry"
+   ],
+   [
+    "Doppler echocardiography",
+    "Echocardiography, doppler",
+    "Doppler cardiography"
+   ],
+   [
+    "Biophone"
+   ],
+   [
+    "Humphrey visual field analyser",
+    "Humphrey field analyser"
+   ],
+   [
+    "Cranial drill"
+   ],
+   [
+    "Examination table",
+    "Exam table",
+    "Exam table paper",
+    "Examination table paper"
+   ],
+   [
+    "Caustic pencil",
+    "Silver nitrate stick"
+   ],
+   [
+    "Impedance cardiography",
+    "Impedance phlebography",
+    "Impedance plethysmography",
+    "Cardiography, impedance",
+    "Thoracic electrical bioimpedance"
+   ],
+   [
+    "Hot air oven"
+   ],
+   [
+    "Bakri balloon"
+   ],
+   [
+    "Emergency tourniquet"
+   ],
+   [
+    "Convatec"
+   ],
+   [
+    "Hybrid operating room"
+   ],
+   [
+    "Flow injection analysis"
+   ],
+   [
+    "Artificial urinary sphincter"
+   ],
+   [
+    "Fetoscopy",
+    "Foetoscopy",
+    "Fetoscopes",
+    "Endoamnioscopy",
+    "Embryoscopy"
+   ],
+   [
+    "Contrast-enhanced ultrasound",
+    "Agitated saline contrast test",
+    "Agitated saline contrast study",
+    "Agitated saline bubble test",
+    "Agitated saline bubble study"
+   ],
+   [
+    "Charcot shower",
+    "Šarko shower"
+   ],
+   [
+    "Autoclave tape"
+   ],
+   [
+    "Cooling vest"
+   ],
+   [
+    "Burn recovery bed",
+    "Burn bed"
+   ],
+   [
+    "Draw sheet"
+   ],
+   [
+    "Double-lumen endobronchial tube",
+    "Double lumen endotracheal tube",
+    "Double lumen tube"
+   ],
+   [
+    "Biothesiometry"
+   ],
+   [
+    "Aspirator",
+    "Nasal aspirator",
+    "Medical aspirator"
+   ],
+   [
+    "Effluent decontamination system"
+   ],
+   [
+    "Hydrocollator"
+   ],
+   [
+    "Design history file"
+   ],
+   [
+    "Home medical equipment"
+   ],
+   [
+    "Esthesiometer",
+    "Aesthesiometer",
+    "Esthesiometry"
+   ],
+   [
+    "Analytical nebulizer"
+   ],
+   [
+    "Carpuject"
+   ],
+   [
+    "Fluorescence image-guided surgery",
+    "Fluorescence guided surgery"
+   ],
+   [
+    "Atelectotrauma",
+    "Atelectrauma",
+    "Cyclic atelectasis"
+   ],
+   [
+    "Airtraq"
+   ],
+   [
+    "Biliblanket"
+   ],
+   [
+    "Bubble sensor",
+    "Ultrasonic bubble sensor",
+    "Capacitive bubble sensor"
+   ],
+   [
+    "Alger brush"
+   ],
+   [
+    "Fotofinder"
+   ],
+   [
+    "Hirtz compass"
+   ],
+   [
+    "Bronchitis kettle"
+   ],
+   [
+    "Blind insertion airway device",
+    "Blind insertion device"
+   ],
+   [
+    "Cutting balloon"
+   ],
+   [
+    "Bioartificial liver device"
+   ],
+   [
+    "Fluid warmer"
+   ],
+   [
+    "Home ultrasound"
+   ],
+   [
+    "Cannulated bar"
+   ],
+   [
+    "Bronchial blocker",
+    "Endobronchial blocker"
+   ],
+   [
+    "Biotrauma"
+   ],
+   [
+    "Bubble oxygenator"
+   ],
+   [
+    "Cryolathe"
+   ],
+   [
+    "Automated tissue image analysis",
+    "Automated tissue image systems",
+    "Histopathology image analysis"
+   ],
+   [
+    "Esophageal doppler",
+    "Esophogeal doppler"
+   ],
+   [
+    "Bodok seal"
+   ],
+   [
+    "Abductor wedge"
+   ],
+   [
+    "Hyalobarrier"
+   ],
+   [
+    "Endoscope reprocessing"
+   ],
+   [
+    "Eucomed"
+   ],
+   [
+    "Duearity",
+    "Cochlearity"
+   ],
+   [
+    "Fracture sonography"
+   ],
+   [
+    "Electromagnetic diaphragm"
+   ],
+   [
+    "Don pack"
+   ],
+   [
+    "Boot"
+   ],
+   [
+    "Advanced airway"
+   ],
+   [
+    "Stethoscope",
+    "Stethescope",
+    "Stethophone",
+    "Stetoscope",
+    "Phonendoscope"
+   ],
+   [
+    "Medical ultrasound",
+    "Pelvic ultrasound",
+    "Ultrasonography",
+    "Ultrasound scan",
+    "Ultrasound diagnosis"
+   ],
+   [
+    "Tracheal intubation",
+    "Endotracheal intubation",
+    "Oropharyngeal intubation",
+    "Orotracheal intubation",
+    "Nasotracheal intubation"
+   ],
+   [
+    "Syringe",
+    "Hypodermic syringe",
+    "Dental syringe",
+    "Disposable syringe",
+    "Oral syringe"
+   ],
+   [
+    "Nail clipper",
+    "Fingernail clippers",
+    "Nail trimmer",
+    "Toenail clipper",
+    "Nail clipping"
+   ],
+   [
+    "Orchidometer",
+    "Orchiometer"
+   ],
+   [
+    "Vacutainer",
+    "Red top tube",
+    "Vacu-tube",
+    "Vaccutainer"
+   ],
+   [
+    "Liquid nitrogen"
+   ],
+   [
+    "Inhaler spacer",
+    "Volumatic spacer",
+    "Holding chamber",
+    "Asthma spacer"
+   ],
+   [
+    "Speculum",
+    "Surgical speculum",
+    "Anal speculum",
+    "In spec",
+    "Eyelid speculum"
+   ],
+   [
+    "Laryngoscopy",
+    "Glidescope",
+    "Laryngoscopes",
+    "Indirect laryngoscopy",
+    "Video laryngoscope"
+   ],
+   [
+    "Sphygmomanometer",
+    "Sphygmomanometry",
+    "Blood pressure meter",
+    "Sphygmomanometre",
+    "Blood pressure cuff"
+   ],
+   [
+    "Stretcher",
+    "Gurney",
+    "Hospital stretcher"
+   ],
+   [
+    "Pessary",
+    "Stem pessary",
+    "Prolapse ring",
+    "Therapeutic pessary",
+    "Occlusive pessary"
+   ],
+   [
+    "Nebulizer",
+    "Nebuliser",
+    "Nebulize",
+    "Nebulized",
+    "Nebulizator"
+   ],
+   [
+    "Optical coherence tomography",
+    "Tomography, optical coherence",
+    "Optical coherence tomography scan"
+   ],
+   [
+    "Tweezers"
+   ],
+   [
+    "Scanning laser ophthalmoscopy",
+    "Optomap",
+    "Scanning laser ophthalmoscope"
+   ],
+   [
+    "Tracheal tube",
+    "Endotracheal tube",
+    "Trach tube",
+    "Tracheal button"
+   ],
+   [
+    "Plethysmograph",
+    "Body plethysmography",
+    "Plethysmography",
+    "Plethysmography, impedance",
+    "Plethysmography, whole body"
+   ],
+   [
+    "Tuohy needle",
+    "Epidural needle"
+   ],
+   [
+    "Medical identification tag",
+    "Medical alert jewelry",
+    "Allergy bracelet",
+    "Medic alert bracelet",
+    "Medical alert jewellery"
+   ],
+   [
+    "Wartenberg wheel",
+    "Neurowheel",
+    "Wartenberg pinwheel",
+    "Wartenberg neurowheel",
+    "Wartenburg wheel"
+   ],
+   [
+    "Life-support system",
+    "Oxygen generating system",
+    "Life-support equipment",
+    "Life support machine"
+   ],
+   [
+    "Truss"
+   ],
+   [
+    "Vacuum extraction",
+    "Vacuum extractor",
+    "Venteuse",
+    "Vacuum extractor delivery",
+    "Vacuum birth"
+   ],
+   [
+    "Jet injector",
+    "Peace gun",
+    "Biojector",
+    "Intraject",
+    "Hypodermic injector gun"
+   ],
+   [
+    "Laser scalpel"
+   ],
+   [
+    "Stroboscope",
+    "Strobotach",
+    "Stroboscopic test",
+    "Stroboscopy"
+   ],
+   [
+    "Ophthalmoscopy",
+    "Ophthalmoscope",
+    "Opthalmoscope",
+    "Indirect ophthalmoscope",
+    "Fundoscopy"
+   ],
+   [
+    "Nasal cannula",
+    "Nasal prong",
+    "Reservoir cannula"
+   ],
+   [
+    "Oxygen concentrator",
+    "Psa oxygen generator"
+   ],
+   [
+    "Pennington clamp",
+    "Duval clamp"
+   ],
+   [
+    "Peak expiratory flow",
+    "Wright scale",
+    "Peak expiratory flow rate",
+    "Peak flow",
+    "Pefr"
+   ],
+   [
+    "Patient gown",
+    "Hospital gowns",
+    "Johnny gown",
+    "Johnny shirt",
+    "Hospital robe"
+   ],
+   [
+    "Nasopharyngeal airway",
+    "Nasal trumpet",
+    "Np airway",
+    "Nose hoses",
+    "Lubey tubey"
+   ],
+   [
+    "Lift chair",
+    "Riser armchair"
+   ],
+   [
+    "Medical gas supply",
+    "Medical pipeline gas supply"
+   ],
+   [
+    "Vacuum insulated evaporator"
+   ],
+   [
+    "Support surface"
+   ],
+   [
+    "Surgical lubricant",
+    "Surgilube",
+    "Medical lubricant"
+   ],
+   [
+    "Optoelectronic plethysmography"
+   ],
+   [
+    "Multileaf collimator"
+   ],
+   [
+    "Otoscope",
+    "Otoscopy",
+    "Auriscope",
+    "Auroscope",
+    "Otolaryngoscope"
+   ],
+   [
+    "Syrette",
+    "Morphine syrette"
+   ],
+   [
+    "Videoscope"
+   ],
+   [
+    "Sound",
+    "Urethral sound",
+    "Trial transfer",
+    "Uterine sounding",
+    "Uterine sound"
+   ],
+   [
+    "Traction splint",
+    "Sager traction splint",
+    "Sager splint",
+    "Thomas splint"
+   ],
+   [
+    "Military anti-shock trousers",
+    "Pneumatic antishock garment"
+   ],
+   [
+    "Incubator",
+    "Cell incubator",
+    "Incubation fluid"
+   ],
+   [
+    "Lead shielding",
+    "Lead shield",
+    "Lead apron",
+    "Lead pig"
+   ],
+   [
+    "Standing frame",
+    "Stand aid",
+    "Standing device",
+    "Standing technology",
+    "Standing box"
+   ],
+   [
+    "Pedorthist",
+    "Pedorthics"
+   ],
+   [
+    "Negative-pressure wound therapy",
+    "Wound vac",
+    "Vacuum dressing",
+    "Vacuum-assisted closure"
+   ],
+   [
+    "Reflex hammer",
+    "Tendon hammer",
+    "Knee hammer"
+   ],
+   [
+    "Syringe filter",
+    "Wheel filters",
+    "Micron filter"
+   ],
+   [
+    "Kidney dish",
+    "Emesis basin",
+    "Pulp kidney dish",
+    "Kidney tray",
+    "Kidney pan"
+   ],
+   [
+    "Trocar",
+    "Mortician's sword",
+    "Trochar",
+    "Trocarize",
+    "Trocharize"
+   ],
+   [
+    "Spica splint",
+    "Thumb spica"
+   ],
+   [
+    "Palatal obturator"
+   ],
+   [
+    "Laser microtome"
+   ],
+   [
+    "Karman cannula",
+    "Karman canula"
+   ],
+   [
+    "Prosorba column"
+   ],
+   [
+    "Urine collection device",
+    "Stadium buddy",
+    "Piddle pack",
+    "Stadium pal",
+    "External urine collection device"
+   ],
+   [
+    "Sensitive skin",
+    "Sensate skin"
+   ],
+   [
+    "Sphygmograph"
+   ],
+   [
+    "Punctal plug",
+    "Punctual plugs",
+    "Punctal occlusion",
+    "Lacrimal plugs"
+   ],
+   [
+    "Incentive spirometer",
+    "Incentive spirometry",
+    "Airlife"
+   ],
+   [
+    "Unna's boot",
+    "Unna boot",
+    "Unna venous boot"
+   ],
+   [
+    "Membrane oxygenator"
+   ],
+   [
+    "Osteomed"
+   ],
+   [
+    "Watson capsule"
+   ],
+   [
+    "Penile implant",
+    "Penile prosthesis",
+    "Penile insert",
+    "Inflatable penile prosthesis",
+    "Surgical penile prosthesis"
+   ],
+   [
+    "Oragene"
+   ],
+   [
+    "Tourniquet",
+    "Torniquet",
+    "Surgical tourniquet",
+    "Tourniquint",
+    "Tourniquent"
+   ],
+   [
+    "Medical calculator"
+   ],
+   [
+    "Ostomy system",
+    "Colostomy bag",
+    "Ostomy bag",
+    "Colostomy pouch",
+    "Poo bag"
+   ],
+   [
+    "Winged infusion set",
+    "Butterfly needle",
+    "Winged infusion needle"
+   ],
+   [
+    "Obstetrical forceps",
+    "Failed forceps",
+    "Forceps delivery",
+    "Forceps extraction",
+    "Delivery forceps"
+   ],
+   [
+    "Yankauer suction tip",
+    "Yankauer",
+    "Suction tip",
+    "Suction tube",
+    "Suction catheter"
+   ],
+   [
+    "Oxygenator",
+    "Heparin-coated blood oxygenator"
+   ],
+   [
+    "Tubex"
+   ],
+   [
+    "Lung counter"
+   ],
+   [
+    "Metal corset",
+    "Iron corset"
+   ],
+   [
+    "Port",
+    "Chest port",
+    "Portacath",
+    "Implantable port",
+    "Subcutaneous port"
+   ],
+   [
+    "Ommaya reservoir",
+    "Ommaya port"
+   ],
+   [
+    "Mammotome"
+   ],
+   [
+    "Mediastinoscope"
+   ],
+   [
+    "Papoose board"
+   ],
+   [
+    "Medical equipment management",
+    "Healthcare technology management"
+   ],
+   [
+    "Murphy drip",
+    "Rectoclysis",
+    "Proctoclyses"
+   ],
+   [
+    "Probe positioning system"
+   ],
+   [
+    "Ventilator-associated lung injury",
+    "Ventilator-induced lung injury"
+   ],
+   [
+    "Portable oxygen concentrator",
+    "Portable oxygen concetrators",
+    "Home oxygen therapy",
+    "Home oxygen"
+   ],
+   [
+    "Instruments used in microbiology",
+    "Castaneda medium"
+   ],
+   [
+    "Instruments used in pathology"
+   ],
+   [
+    "Instruments used in radiology"
+   ],
+   [
+    "Instruments used in oncology"
+   ],
+   [
+    "Instruments used in cardiology"
+   ],
+   [
+    "Instruments used in dermatology"
+   ],
+   [
+    "Instruments used in urology"
+   ],
+   [
+    "Scrubs",
+    "Surgical scrubs",
+    "Surgical greens",
+    "Medical uniform",
+    "Medical scrubs"
+   ],
+   [
+    "Patient lift",
+    "Sit-to-stand lift",
+    "Patient hoist",
+    "Sling lift",
+    "Ceiling lift"
+   ],
+   [
+    "Urinal",
+    "Urine bottle",
+    "Male urinal",
+    "Portable urinal"
+   ],
+   [
+    "Suzuki frame"
+   ],
+   [
+    "Standing wheelchair"
+   ],
+   [
+    "Tube stripper"
+   ],
+   [
+    "Rhinoscope",
+    "Nasoscope",
+    "Rhinoscopy"
+   ],
+   [
+    "Scavenger system"
+   ],
+   [
+    "Wangensteen suction",
+    "Wagensteen suction tube"
+   ],
+   [
+    "Medical encyclopedia",
+    "Medical book",
+    "Medical handbook"
+   ],
+   [
+    "Perineometer",
+    "Kegel perineometer"
+   ],
+   [
+    "Surgical lighting",
+    "Surgical light",
+    "Surgery lights",
+    "Surgery lighting",
+    "Operation lighting"
+   ],
+   [
+    "Tongue depressor",
+    "Popsicle sticks",
+    "Wooden spatula",
+    "Toungue depressor"
+   ],
+   [
+    "Lung flute"
+   ],
+   [
+    "Inadine"
+   ],
+   [
+    "Operating table",
+    "Operating room table"
+   ],
+   [
+    "Medical bag",
+    "Doctor's bag",
+    "Doctor bag",
+    "Physician's bag",
+    "Physician bag"
+   ],
+   [
+    "Intubation",
+    "Entubation",
+    "Intubated"
+   ],
+   [
+    "Nurse call button",
+    "Patient call button",
+    "Nurse call system"
+   ],
+   [
+    "Plague doctor costume",
+    "Beak doctor costume",
+    "Plague mask",
+    "Bird mask",
+    "Beak mask"
+   ],
+   [
+    "Nanoneedle"
+   ],
+   [
+    "Stadiometer"
+   ],
+   [
+    "Michaab",
+    "Lithotrite"
+   ],
+   [
+    "Sugar pack"
+   ],
+   [
+    "Vaccine vial monitor"
+   ],
+   [
+    "Safety syringe",
+    "Reuse of syringes",
+    "Safety needle",
+    "Auto disable syringe"
+   ],
+   [
+    "Veress needle"
+   ],
+   [
+    "Trimprob"
+   ],
+   [
+    "Thorpe tube flowmeter"
+   ],
+   [
+    "Straw"
+   ],
+   [
+    "Pinard horn",
+    "Fetal stethoscope",
+    "Pinard's stethoscope"
+   ],
+   [
+    "Sterile processing",
+    "Sterile processing department",
+    "Central supply department",
+    "Central supply",
+    "Sterile processing service"
+   ],
+   [
+    "Shirley drain"
+   ],
+   [
+    "Mechanical power"
+   ],
+   [
+    "Schiøtz tonometer",
+    "Schiøtz tonometry",
+    "Schiotz tonometer",
+    "Schiotz tonometry",
+    "Shett's tonometer"
+   ],
+   [
+    "Liver support system",
+    "Liver dialysis",
+    "Extracorporeal hepatic assistance"
+   ],
+   [
+    "Laryngeal tube",
+    "King laryngeal tube"
+   ],
+   [
+    "Low dead space syringe",
+    "Low dead-volume syringe",
+    "Syringe dead space"
+   ],
+   [
+    "Rectal dilator",
+    "Stretchable anus",
+    "Anal dilator"
+   ],
+   [
+    "Liftware",
+    "Liftware spoon"
+   ],
+   [
+    "Word catheter"
+   ],
+   [
+    "Welner table"
+   ],
+   [
+    "Scrambler therapy"
+   ],
+   [
+    "Pneumonia jacket"
+   ],
+   [
+    "Venous access"
+   ],
+   [
+    "Strain rate imaging",
+    "Myocardial deformation imaging",
+    "Strain echocardiography"
+   ],
+   [
+    "Maddox wing"
+   ],
+   [
+    "Ultrasound computer tomography"
+   ],
+   [
+    "Polymer sponge"
+   ],
+   [
+    "Rheotrauma"
+   ],
+   [
+    "Microneedle drug delivery"
+   ],
+   [
+    "Weighted blanket",
+    "Deep pressure therapy",
+    "Deep pressure",
+    "Deep touch",
+    "Deep touch therapy"
+   ],
+   [
+    "Vacuum bell"
+   ],
+   [
+    "Medical gown",
+    "Isolation gown"
+   ],
+   [
+    "Serbian barrel"
+   ],
+   [
+    "Injector pen",
+    "Insulin pen",
+    "Pen needles",
+    "Clickfine pen needles",
+    "Medication pen"
+   ],
+   [
+    "Truenat"
+   ],
+   [
+    "Transfer board",
+    "Slide board"
+   ],
+   [
+    "Selective organ targeting"
+   ],
+   [
+    "Skin electrode gel"
+   ],
+   [
+    "Microneedles"
+   ],
+   [
+    "Pulse duplicator"
+   ],
+   [
+    "Nellcor"
+   ],
+   [
+    "Somanetics"
+   ],
+   [
+    "Neupulse"
+   ]
+  ],
+  "Name a circus skill": [
+   [
+    "Yo-yo",
+    "Bandalore",
+    "Yo-yo trick",
+    "Yoyoing",
+    "Butterfly yo-yo"
+   ],
+   [
+    "Ventriloquism",
+    "Ventriloquist",
+    "Vantriliquism",
+    "Biloquism",
+    "Ventriloquy"
+   ],
+   [
+    "Kendama",
+    "Yo-yo-yo-yo"
+   ],
+   [
+    "Magic",
+    "Illusionist",
+    "Stage magic",
+    "Stage magician",
+    "Magic trick"
+   ],
+   [
+    "Strongman",
+    "Strongperson",
+    "Strength athlete",
+    "Strength athletic",
+    "Strongmen"
+   ],
+   [
+    "Contortion",
+    "Contortionist",
+    "Contortionism",
+    "Ballet splits",
+    "Contorsion"
+   ],
+   [
+    "Acrobatics",
+    "Acrobats",
+    "Acrobatic performance",
+    "Acrobatically",
+    "Aerialist"
+   ],
+   [
+    "Roustabout",
+    "Rouseabout"
+   ],
+   [
+    "Circus clown",
+    "Notable clowns"
+   ],
+   [
+    "Ringmaster",
+    "Ringmistress",
+    "Circus ringmaster",
+    "Circus manager"
+   ],
+   [
+    "Firewalking",
+    "Firewalk",
+    "Walking on embers",
+    "Coal walk",
+    "Vilavilairevo"
+   ],
+   [
+    "Sideshow",
+    "Ten in one",
+    "Circus sideshow"
+   ],
+   [
+    "Slacklining",
+    "Highlining",
+    "Slackline",
+    "Urbanlining",
+    "Slackliner"
+   ],
+   [
+    "Juggling",
+    "Jugglers",
+    "Juggle",
+    "Juggling competition",
+    "Ball juggler"
+   ],
+   [
+    "Cardistry",
+    "Extreme card manipulation",
+    "Card flourish",
+    "Fanning cards",
+    "Card flourishing"
+   ],
+   [
+    "Tightrope walking",
+    "Tight-rope walker",
+    "Tight-rope",
+    "Freestyle slackline",
+    "Highwire walker"
+   ],
+   [
+    "Sword swallowing",
+    "Sword swallower",
+    "Sword swallow"
+   ],
+   [
+    "Contact juggling",
+    "Sphereplay",
+    "Fushigi ball",
+    "Body rolling"
+   ],
+   [
+    "Aerial silk",
+    "Aerial tissu",
+    "Aerial contortion",
+    "Aerial tissue",
+    "Tissue climbing"
+   ],
+   [
+    "Globe of death"
+   ],
+   [
+    "Fire breathing"
+   ],
+   [
+    "Human cannonball",
+    "Man cannon",
+    "Human canonball",
+    "Human projectile"
+   ],
+   [
+    "Knife throwing",
+    "Throwing knife.",
+    "Knife thrower"
+   ],
+   [
+    "Human pyramid",
+    "Kumitaiso",
+    "Acrobatic pyramid"
+   ],
+   [
+    "Fire performance",
+    "Firedancing",
+    "Fire-twirling",
+    "Fire spinning",
+    "Fire troupe"
+   ],
+   [
+    "Fire eating",
+    "Fire-eaters",
+    "Fire swallowing",
+    "Eating fire"
+   ],
+   [
+    "Baton twirling",
+    "Baton twirlers",
+    "Baton twirl",
+    "Baton tossing",
+    "Baton toss"
+   ],
+   [
+    "Lion taming",
+    "Lion tamer",
+    "Lion trainer",
+    "Tame lion",
+    "Tiger taming"
+   ],
+   [
+    "Hair hang",
+    "Hair hanging"
+   ],
+   [
+    "Acro dance",
+    "Acrobatic dance",
+    "Gymnastic dance",
+    "Elbow stand",
+    "Acro shoes"
+   ],
+   [
+    "Ursari",
+    "Ursar",
+    "Richinara",
+    "Coşniţari"
+   ],
+   [
+    "Flying trapeze"
+   ],
+   [
+    "Wheel gymnastics",
+    "Gymnastics wheel",
+    "Rhönrad",
+    "German wheel",
+    "Gym wheel"
+   ],
+   [
+    "Artistic cycling",
+    "Trick cycling",
+    "Artistic cyclist",
+    "Trick cyclist"
+   ],
+   [
+    "Russian swing"
+   ],
+   [
+    "Plate spinning",
+    "Spinning plate",
+    "Plate twirling",
+    "Plate spinner"
+   ],
+   [
+    "Impalement arts"
+   ],
+   [
+    "Trick riding",
+    "Stunt riders",
+    "Roman riding",
+    "Trick rider",
+    "Horse riding stunts"
+   ],
+   [
+    "Twirling",
+    "Twirled",
+    "Staff twirling"
+   ],
+   [
+    "Corde lisse",
+    "Cord de lys",
+    "Aerial rope"
+   ],
+   [
+    "Acrobalance"
+   ],
+   [
+    "Aerial straps"
+   ],
+   [
+    "Iron jaw"
+   ],
+   [
+    "Hand walking"
+   ],
+   [
+    "Teeterboard",
+    "Korean plank"
+   ],
+   [
+    "Spanish web"
+   ],
+   [
+    "Slackwire",
+    "Slackrope"
+   ],
+   [
+    "Cloud swing"
+   ],
+   [
+    "Trick roping",
+    "Rope spinning",
+    "Trick roper"
+   ],
+   [
+    "Toss juggling",
+    "Juggling toss"
+   ],
+   [
+    "Risley",
+    "Couch juggling",
+    "Foot-juggling",
+    "Antipodism",
+    "Risley act"
+   ],
+   [
+    "Adagio"
+   ],
+   [
+    "Target girl"
+   ],
+   [
+    "Russian bar",
+    "Russian barre"
+   ],
+   [
+    "Shallow diving",
+    "Shallow water dive",
+    "Shallow dive"
+   ],
+   [
+    "Cradle",
+    "Aerial cradle"
+   ],
+   [
+    "Rolling globe"
+   ],
+   [
+    "Static trapeze",
+    "Triple trapeze",
+    "Fixed trapeze",
+    "Multiple trapeze",
+    "Double trapeze"
+   ],
+   [
+    "Hot water bottle blowing"
+   ],
+   [
+    "Hat manipulation",
+    "Chapography"
+   ],
+   [
+    "Cigar box juggling"
+   ],
+   [
+    "Perch",
+    "Perch pole"
+   ],
+   [
+    "Rope-dancing",
+    "Rope-dancer",
+    "Rope-sliding"
+   ],
+   [
+    "Roman ladders"
+   ],
+   [
+    "Chair acrobatics",
+    "Balancing on chairs",
+    "Kebbling",
+    "Chair balancing"
+   ],
+   [
+    "Hoop busker"
+   ]
+  ]
+ },
  "answers": {
   "Name a job that needs a uniform": [
    [
@@ -96,6 +2978,37 @@
    ],
    [
     "smoke"
+   ]
+  ],
+  "Name an ice cream flavour": [
+   [
+    "Teaberry ice cream"
+   ],
+   [
+    "Queso ice cream",
+    "Cheese ice cream",
+    "Keso ice cream",
+    "Cheddar cheese ice cream"
+   ],
+   [
+    "Cornish ice cream"
+   ],
+   [
+    "Black raspberry ice cream"
+   ],
+   [
+    "Sili ice cream",
+    "Chili ice cream",
+    "Labuyo ice cream"
+   ],
+   [
+    "Tramontana"
+   ],
+   [
+    "Storm"
+   ],
+   [
+    "Chocolate chocolate chip"
    ]
   ]
  }
