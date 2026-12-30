@@ -11219,6 +11219,235 @@
     "Level-sice",
     "Pitch-buttock"
    ]
+  ],
+  "Name a magic trick": [
+   [
+    "Ouija",
+    "Ouija board",
+    "Talking boards",
+    "Ouiji",
+    "Weejee"
+   ],
+   [
+    "Pepper's ghost",
+    "Pepper's ghost illusion",
+    "Musion",
+    "Pepper ghost",
+    "False hologram"
+   ],
+   [
+    "Bullet catch",
+    "Bullet trick",
+    "Bullet-catching trick"
+   ],
+   [
+    "Sawing a woman in half",
+    "Sawing a lady in half",
+    "Sawing a girl in half",
+    "Sawing a person in half",
+    "Cutting a woman in half"
+   ],
+   [
+    "Escapology",
+    "Escapologist",
+    "Escape artist",
+    "Cabinet escape",
+    "Unescapable"
+   ],
+   [
+    "Spoon bending",
+    "Psychic metal bending"
+   ],
+   [
+    "Cups and balls",
+    "Cup and ball trick",
+    "Balls and cups",
+    "Chop cup"
+   ],
+   [
+    "Indian rope trick"
+   ],
+   [
+    "Palming"
+   ],
+   [
+    "Smoke and mirrors"
+   ],
+   [
+    "Needle-through-arm"
+   ],
+   [
+    "Quick-change",
+    "Quick change artist",
+    "List of quick-change acts"
+   ],
+   [
+    "Bologna bottle",
+    "Devil's cola bottle",
+    "Philosophical vial",
+    "Bologna vial",
+    "Bologna phial"
+   ],
+   [
+    "Levitation",
+    "Hummer card",
+    "Levitation illusion"
+   ],
+   [
+    "Dove pan"
+   ],
+   [
+    "Metamorphosis",
+    "Metamorphosis trick",
+    "Sub trunk",
+    "Substitution trunk"
+   ],
+   [
+    "Swami gimmick",
+    "Nail writer"
+   ],
+   [
+    "Chinese linking rings"
+   ],
+   [
+    "Hat-trick",
+    "Rabbit from a hat",
+    "Pulling a rabbit out of a hat"
+   ],
+   [
+    "Book test"
+   ],
+   [
+    "Billet reading",
+    "One-ahead method",
+    "Pellet reading",
+    "One ahead principle"
+   ],
+   [
+    "Muscle reading",
+    "Hellstromism",
+    "Cumberlandism"
+   ],
+   [
+    "Inexhaustible bottle",
+    "Assassins teapot"
+   ],
+   [
+    "Three cups problem"
+   ],
+   [
+    "Guillotine",
+    "Finger guillotine",
+    "Finger chopper"
+   ],
+   [
+    "French drop"
+   ],
+   [
+    "Cut and restore rope trick",
+    "Cut and restored rope"
+   ],
+   [
+    "Invisible touch",
+    "Psychokinetic touch"
+   ],
+   [
+    "Bill in lemon"
+   ],
+   [
+    "Origami"
+   ],
+   [
+    "Vanishing bird cage"
+   ],
+   [
+    "Portal"
+   ],
+   [
+    "Detachable thumb"
+   ],
+   [
+    "Squeeze box"
+   ],
+   [
+    "Devil's torture chamber"
+   ],
+   [
+    "Thumb tip"
+   ],
+   [
+    "Okito box"
+   ],
+   [
+    "Polka-dot paint"
+   ],
+   [
+    "Blow book",
+    "Magic coloring book"
+   ],
+   [
+    "Table of death"
+   ],
+   [
+    "Animal perception of magic"
+   ],
+   [
+    "Predicament escape"
+   ],
+   [
+    "Coin snatching",
+    "Chinese elbow trick"
+   ],
+   [
+    "Hot foil trick"
+   ],
+   [
+    "Glorpy"
+   ],
+   [
+    "Scotch and soda"
+   ],
+   [
+    "Chink-a-chink",
+    "Coin matrix"
+   ],
+   [
+    "Thumper"
+   ],
+   [
+    "Wringer"
+   ],
+   [
+    "Dismemberment"
+   ],
+   [
+    "Indian basket trick"
+   ],
+   [
+    "Floating match on card",
+    "Floating match"
+   ],
+   [
+    "Impaled"
+   ],
+   [
+    "Zombie ball"
+   ],
+   [
+    "Multiplying billiard balls"
+   ],
+   [
+    "Coins through table"
+   ],
+   [
+    "Matrix"
+   ],
+   [
+    "Magician's force"
+   ],
+   [
+    "False thumb"
+   ]
   ]
  },
  "answers": {
@@ -11508,6 +11737,199 @@
    ],
    [
     "Manpacks"
+   ]
+  ],
+  "Name a kitchen or household appliance": [
+   [
+    "Barbecue",
+    "Barbecuing",
+    "Barbeque",
+    "Barbequed",
+    "Barbicoa"
+   ],
+   [
+    "Induction cooking",
+    "Induction hob",
+    "Induction range",
+    "Induction cookers",
+    "Induction stove"
+   ],
+   [
+    "Coffee percolator",
+    "Percolator",
+    "Perking",
+    "Perked",
+    "Percolates"
+   ],
+   [
+    "Sump pump"
+   ],
+   [
+    "Lighter",
+    "Cigarette lighters",
+    "Butane lighter",
+    "Rippo",
+    "Permanent match"
+   ],
+   [
+    "Brazier"
+   ],
+   [
+    "Sabbath mode",
+    "Shabbos mode",
+    "Shabbat module",
+    "Shabbat mode",
+    "Shabbat mechanism"
+   ],
+   [
+    "Mousetrap",
+    "Rat trap",
+    "Snap trap",
+    "Rat trapping"
+   ],
+   [
+    "Gun-powered mousetrap"
+   ],
+   [
+    "Comal"
+   ],
+   [
+    "Shichirin",
+    "Sitirin"
+   ],
+   [
+    "Mess kit",
+    "Mess tin",
+    "Cook set",
+    "Mess gear"
+   ],
+   [
+    "Field kitchen",
+    "Gulaschkanon",
+    "Gulaschkanone",
+    "Battlefield kitchen",
+    "Expeditionary kitchen"
+   ],
+   [
+    "Matchbook",
+    "Matchcover",
+    "Paper match",
+    "Book of matches"
+   ],
+   [
+    "Matchbox"
+   ],
+   [
+    "Roasting jack",
+    "Chimney jack",
+    "Smoke-jack",
+    "Turnspit",
+    "Clock jack"
+   ],
+   [
+    "Soda machine",
+    "Soda maker"
+   ],
+   [
+    "Remoska",
+    "Prodiż"
+   ],
+   [
+    "Susceptor",
+    "Crisping sleeve",
+    "Browning sleeve",
+    "Microwave susceptor"
+   ],
+   [
+    "Quooker"
+   ],
+   [
+    "Crisper drawer"
+   ],
+   [
+    "Charbroiler",
+    "Charbroiling",
+    "Chargrill",
+    "Charbroil",
+    "Chargriller"
+   ],
+   [
+    "Thor washing machine"
+   ],
+   [
+    "Thermal immersion circulator",
+    "Immersion circulator"
+   ],
+   [
+    "Rice polisher",
+    "Rice polishing"
+   ],
+   [
+    "Chimney starter",
+    "Charcoal chimney",
+    "Kindle can",
+    "Lighting cone"
+   ],
+   [
+    "Soy milk maker"
+   ],
+   [
+    "Chocolate pot",
+    "Chocolatera",
+    "Tsokolatera"
+   ],
+   [
+    "Bachelor griller",
+    "Mini oven",
+    "Bachelor cooker"
+   ],
+   [
+    "Chocolatiere"
+   ],
+   [
+    "Crêpe maker"
+   ],
+   [
+    "Fufu machine"
+   ],
+   [
+    "Appliance recycling"
+   ],
+   [
+    "Manual vacuum cleaner"
+   ],
+   [
+    "Pancake machine"
+   ],
+   [
+    "Krampouz"
+   ],
+   [
+    "Burjiko"
+   ],
+   [
+    "Appliance plug"
+   ],
+   [
+    "Corn roaster"
+   ],
+   [
+    "Tie press"
+   ],
+   [
+    "Churrasqueira"
+   ],
+   [
+    "Salamander broiler"
+   ],
+   [
+    "Auto reignition"
+   ],
+   [
+    "Footman"
+   ],
+   [
+    "Keygoes"
    ]
   ]
  }
