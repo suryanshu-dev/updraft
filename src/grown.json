@@ -9435,6 +9435,1495 @@
     "Jo Jo White",
     "Joseph Henry White"
    ]
+  ],
+  "Name something you wear on your feet": [
+   [
+    "Shoe size",
+    "Shoe wide",
+    "Shoe width",
+    "Foot wide",
+    "Foot width"
+   ],
+   [
+    "Shoe",
+    "Shoes",
+    "Custom insoles",
+    "Orthopaedic footwear",
+    "Insole"
+   ],
+   [
+    "Sneakers",
+    "Trainers",
+    "Running shoes",
+    "Tennis shoes",
+    "Sneaker boot"
+   ],
+   [
+    "Boot",
+    "Work boots",
+    "Hardboot"
+   ],
+   [
+    "Clog",
+    "Wooden shoe",
+    "Cloggs",
+    "Wooden shoes",
+    "Takunya"
+   ],
+   [
+    "Shoemaking",
+    "Shoe shop",
+    "Shoe maker",
+    "Cobbling",
+    "Bootmaker"
+   ],
+   [
+    "Snowshoe",
+    "Snowshoes",
+    "Snowshoeing",
+    "Show shoes",
+    "Snow racket"
+   ],
+   [
+    "Slipper",
+    "Slipper socks",
+    "Animal slippers",
+    "Evening slipper",
+    "Pantofle"
+   ],
+   [
+    "Sandal",
+    "Sandles",
+    "Jap flaps",
+    "Barefoot sandals",
+    "Baxeae"
+   ],
+   [
+    "Mexican pointy boots"
+   ],
+   [
+    "Steel-toe boot",
+    "Safety boots",
+    "Steel toe",
+    "Steel toe shoe",
+    "Steel-toed boots"
+   ],
+   [
+    "Drinking from shoes",
+    "Shoey"
+   ],
+   [
+    "Stilts",
+    "Stilt walking",
+    "Stiltwalker",
+    "Drywall stilts",
+    "Handwerkerstelzen"
+   ],
+   [
+    "Footwrap",
+    "Portyanki",
+    "Foot cloths",
+    "Footrags",
+    "Foot bandages"
+   ],
+   [
+    "Kirza"
+   ],
+   [
+    "Bovver boot"
+   ],
+   [
+    "Fashion boot",
+    "Ankle boot",
+    "High-heeled boot",
+    "High button shoe"
+   ],
+   [
+    "Athletic shoe"
+   ],
+   [
+    "Toe cleavage"
+   ],
+   [
+    "Träskor"
+   ],
+   [
+    "Turkish clogs",
+    "Nalins"
+   ],
+   [
+    "Blake construction",
+    "Blake stitch"
+   ],
+   [
+    "Abandoned footwear",
+    "Old boot",
+    "Abandoned shoe",
+    "Abandoned shoes"
+   ],
+   [
+    "Ciocia",
+    "Zampitto",
+    "Cioce",
+    "Ciocie"
+   ],
+   [
+    "Shoe heel",
+    "Flat heels"
+   ],
+   [
+    "Cantabrian albarcas",
+    "Albarca"
+   ],
+   [
+    "Forensic footwear evidence"
+   ],
+   [
+    "Hwahyejang",
+    "Hwahye",
+    "Ggotsin"
+   ],
+   [
+    "Strappy sandals"
+   ],
+   [
+    "Heel lift"
+   ],
+   [
+    "Chunky sandals"
+   ],
+   [
+    "Markoob",
+    "Markoub",
+    "Marakib"
+   ],
+   [
+    "Flipsters"
+   ]
+  ],
+  "Name something you find in a gym": [
+   [
+    "Pole dance",
+    "Stripper pole",
+    "Pole dancing",
+    "Dance pole",
+    "Pole dancer"
+   ],
+   [
+    "Baoding balls",
+    "Chinese health balls",
+    "Chinese balls",
+    "Health balls",
+    "Healthy balls"
+   ],
+   [
+    "Inversion therapy",
+    "Gravity boots",
+    "Inversion system",
+    "Gravity guidance",
+    "Inverting"
+   ],
+   [
+    "Treadmill",
+    "Electric walking machine",
+    "Electric walker"
+   ],
+   [
+    "Resistance band",
+    "Exercise band",
+    "Resistance tube"
+   ],
+   [
+    "Punching bag",
+    "Boxing bag",
+    "Heavy bag",
+    "Speed bag",
+    "Kicking bag"
+   ],
+   [
+    "Pedometer",
+    "Step counter",
+    "Pedometre",
+    "Ten thousand steps"
+   ],
+   [
+    "Medicine ball",
+    "Med ball"
+   ],
+   [
+    "Mallakhamba",
+    "Malkhamb",
+    "Mallakhamb"
+   ],
+   [
+    "Indoor rower",
+    "Indoor rowing",
+    "Rowing machine",
+    "Erg machine",
+    "Indoor rowing equipment"
+   ],
+   [
+    "Elliptical trainer",
+    "Elliptical machine",
+    "Cross trainer",
+    "Eliptical machine",
+    "Eliptical exercise"
+   ],
+   [
+    "Vibrating belt machine"
+   ],
+   [
+    "Training sled"
+   ],
+   [
+    "Roman chair",
+    "Captains chair",
+    "Reverse sit-up"
+   ],
+   [
+    "Bullworker"
+   ],
+   [
+    "Aerobie",
+    "Flying ring"
+   ],
+   [
+    "Gyroscopic exercise tool",
+    "Dynabee",
+    "Gyrotwister",
+    "Therabee",
+    "Powerball neon green"
+   ],
+   [
+    "Stationary bicycle",
+    "Exercise bike",
+    "Stationary bike",
+    "Stationary bicycling",
+    "Cycloergometer"
+   ],
+   [
+    "Grippers",
+    "Grip exerciser",
+    "Hand grippers"
+   ],
+   [
+    "Balance board",
+    "Rola bola",
+    "Bongo board",
+    "Indo board",
+    "Rolla bolla"
+   ],
+   [
+    "Wheel gymnastics",
+    "Gymnastics wheel",
+    "Rhönrad",
+    "German wheel",
+    "Gym wheel"
+   ],
+   [
+    "Heart rate monitor",
+    "Heart monitor",
+    "Pulse meter",
+    "Heartbeat sensor",
+    "Strap test"
+   ],
+   [
+    "Exercise machine",
+    "Fitness machine",
+    "Standing calf raise machine"
+   ],
+   [
+    "Exercise ball",
+    "Gym ball",
+    "Therapy ball",
+    "Fitness ball",
+    "Pilates ball"
+   ],
+   [
+    "Rocker bottom shoe",
+    "Round sole shoes",
+    "Rounded sole shoe",
+    "Round sole shoe",
+    "Rocker bottoms"
+   ],
+   [
+    "Yoga mat"
+   ],
+   [
+    "Foam roller",
+    "Foam rolling",
+    "Foam roll"
+   ],
+   [
+    "Soloflex"
+   ],
+   [
+    "Bulgarian bag"
+   ],
+   [
+    "Lagree"
+   ],
+   [
+    "Spinning"
+   ],
+   [
+    "Battling ropes",
+    "Battle ropes",
+    "Heavy ropes"
+   ],
+   [
+    "Aerotrim",
+    "Human gyroscope"
+   ],
+   [
+    "Omnidirectional treadmill",
+    "Cyberwalk"
+   ],
+   [
+    "Treadmill desk",
+    "Treadmill workstation",
+    "Walking workstation",
+    "Walking desk",
+    "Exercise desk"
+   ],
+   [
+    "Yoga brick",
+    "Yoga block"
+   ],
+   [
+    "Orion flywheel exercise device"
+   ],
+   [
+    "Power tower",
+    "Vertical knee raise",
+    "Knee raise station"
+   ],
+   [
+    "Fitness trail",
+    "Trim trail",
+    "Par course",
+    "Vitaparcour"
+   ],
+   [
+    "Wrist roller"
+   ],
+   [
+    "Horseback riding simulators"
+   ],
+   [
+    "Abdomenizer",
+    "Abdominizer",
+    "Abdomemizer"
+   ],
+   [
+    "Plyo box",
+    "Plyometric box"
+   ],
+   [
+    "Yoga using props",
+    "Chair yoga",
+    "Yoga prop",
+    "Yoga using chairs",
+    "Yoga with props"
+   ],
+   [
+    "Scrum machine"
+   ],
+   [
+    "Climbing gym",
+    "Climbing garden",
+    "Klettergarten",
+    "Rock climbing gym",
+    "Climbing center"
+   ],
+   [
+    "Footbonaut"
+   ],
+   [
+    "Gymnasticon"
+   ],
+   [
+    "Gamebike"
+   ],
+   [
+    "Range of motion"
+   ],
+   [
+    "Slant board"
+   ],
+   [
+    "Hydraulic exercise equipment"
+   ],
+   [
+    "Pneumatic exercise equipment",
+    "Pneumatic machines"
+   ],
+   [
+    "Wheelchair trainer"
+   ],
+   [
+    "Bone exercise monitor"
+   ],
+   [
+    "Flywheel training equipment"
+   ]
+  ],
+  "Name a lake in Canada": [
+   [
+    "Lake Superior",
+    "Superior"
+   ],
+   [
+    "Lake Ontario",
+    "Lake America"
+   ],
+   [
+    "Lake Erie",
+    "Erie"
+   ],
+   [
+    "Lake Huron",
+    "Huron"
+   ],
+   [
+    "Lake Winnipeg"
+   ],
+   [
+    "Great Slave Lake",
+    "Tinde’e",
+    "Tıdeè",
+    "Tucho",
+    "Tu Nedhé"
+   ],
+   [
+    "Great Bear Lake",
+    "Sahtú"
+   ],
+   [
+    "Lake Athabasca",
+    "Athabasca"
+   ],
+   [
+    "Lake Champlain",
+    "Champlain"
+   ],
+   [
+    "Lake Saint Clair",
+    "Lac Sainte-Claire",
+    "Lake St Clair",
+    "Lake St. Clair"
+   ],
+   [
+    "Lake Manitoba"
+   ],
+   [
+    "Lake Nipigon",
+    "Lac Nipigon"
+   ],
+   [
+    "Lake of the Woods",
+    "Big Traverse Bay",
+    "Lac des Bois",
+    "Lake Des Isles",
+    "Lake du Bois"
+   ],
+   [
+    "Moraine Lake"
+   ],
+   [
+    "Lake Winnipegosis"
+   ],
+   [
+    "Nettilling Lake"
+   ],
+   [
+    "Reindeer Lake"
+   ],
+   [
+    "Lake Agassiz",
+    "glacial Lake Agassiz"
+   ],
+   [
+    "Lake Louise"
+   ],
+   [
+    "Lesser Slave Lake"
+   ],
+   [
+    "Manicouagan Reservoir",
+    "Eye of Quebec",
+    "Lake Manicouagan"
+   ],
+   [
+    "Lake Simcoe"
+   ],
+   [
+    "Peyto Lake"
+   ],
+   [
+    "Rainy Lake",
+    "Lac à la Pluie",
+    "Lac la Pluie"
+   ],
+   [
+    "Atlin Lake"
+   ],
+   [
+    "Lake Manitou"
+   ],
+   [
+    "Lake Nipissing"
+   ],
+   [
+    "Okanagan Lake",
+    "Lake Okanagan"
+   ],
+   [
+    "Wollaston Lake"
+   ],
+   [
+    "Abraham Lake"
+   ],
+   [
+    "Spotted Lake"
+   ],
+   [
+    "Kootenay Lake"
+   ],
+   [
+    "Baker Lake"
+   ],
+   [
+    "Amadjuak Lake"
+   ],
+   [
+    "Lake Abitibi",
+    "Lac Abitibi"
+   ],
+   [
+    "Cedar Lake"
+   ],
+   [
+    "Williston Lake"
+   ],
+   [
+    "Lake Mistassini",
+    "Lac Mistassini"
+   ],
+   [
+    "Lake Melville"
+   ],
+   [
+    "Dubawnt Lake",
+    "Kamilikuak"
+   ],
+   [
+    "Lake St. John"
+   ],
+   [
+    "Quesnel Lake"
+   ],
+   [
+    "Aberdeen Lake"
+   ],
+   [
+    "Lake Claire"
+   ],
+   [
+    "Smallwood Reservoir"
+   ],
+   [
+    "Adams Lake"
+   ],
+   [
+    "Lac Seul"
+   ],
+   [
+    "Bras d'Or Lake"
+   ],
+   [
+    "Kluane Lake"
+   ],
+   [
+    "Maligne Lake"
+   ],
+   [
+    "Lake Hazen"
+   ],
+   [
+    "Bow Lake"
+   ],
+   [
+    "Cold Lake"
+   ],
+   [
+    "Caniapiscau Reservoir"
+   ],
+   [
+    "Island Lake"
+   ],
+   [
+    "Babine Lake"
+   ],
+   [
+    "Lake of Two Mountains"
+   ],
+   [
+    "Gods Lake"
+   ],
+   [
+    "Yathkyed Lake"
+   ],
+   [
+    "Lake Minnewanka"
+   ],
+   [
+    "Southern Indian Lake"
+   ],
+   [
+    "Dauphin Lake"
+   ],
+   [
+    "Kasba Lake"
+   ],
+   [
+    "Kinney Lake"
+   ],
+   [
+    "Columbia Lake"
+   ],
+   [
+    "Bennett Lake",
+    "Lake Bennett"
+   ],
+   [
+    "Cree Lake"
+   ],
+   [
+    "Tagish Lake"
+   ],
+   [
+    "Bistcho Lake"
+   ],
+   [
+    "Lake Diefenbaker"
+   ],
+   [
+    "Molson Lake"
+   ],
+   [
+    "Wiyâshâkimî Lake",
+    "Clearwater Lake",
+    "Clearwater Lakes",
+    "lac à l’Eau Claire",
+    "lac Wiyashakimi"
+   ],
+   [
+    "Nueltin Lake"
+   ],
+   [
+    "Beaverhill Lake"
+   ],
+   [
+    "Garibaldi Lake"
+   ],
+   [
+    "Grand Lake"
+   ],
+   [
+    "Lac la Ronge"
+   ],
+   [
+    "Teslin Lake"
+   ],
+   [
+    "Lac Saint-Louis"
+   ],
+   [
+    "Ennadai Lake"
+   ],
+   [
+    "Peter Pond Lake",
+    "Peter Pond"
+   ],
+   [
+    "Lake Memphremagog"
+   ],
+   [
+    "Lac Minto",
+    "Lake Minto"
+   ],
+   [
+    "Lac la Biche"
+   ],
+   [
+    "Artillery Lake",
+    "Ɂedacho Túe"
+   ],
+   [
+    "Lake O'Hara"
+   ],
+   [
+    "Playgreen Lake"
+   ],
+   [
+    "Buttle Lake"
+   ],
+   [
+    "Lac Bienville",
+    "Lake Bienville"
+   ],
+   [
+    "Oxford Lake"
+   ],
+   [
+    "Lac La Martre"
+   ],
+   [
+    "Big Trout Lake"
+   ],
+   [
+    "Lake Timiskaming"
+   ],
+   [
+    "Kamloops Lake"
+   ],
+   [
+    "Pigeon Lake"
+   ],
+   [
+    "Napaktulik Lake",
+    "Napaktulik",
+    "Takijuq Lake",
+    "Takiyuak Lake"
+   ],
+   [
+    "Gander Lake"
+   ],
+   [
+    "Harrison Lake"
+   ],
+   [
+    "Lake Laberge"
+   ],
+   [
+    "Lake Agnes"
+   ],
+   [
+    "Shuswap Lake"
+   ],
+   [
+    "Marsh Lake"
+   ],
+   [
+    "Churchill Lake",
+    "Churchill"
+   ],
+   [
+    "Angikuni Lake"
+   ],
+   [
+    "Stuart Lake",
+    "Nak'albun"
+   ],
+   [
+    "Christina Lake"
+   ],
+   [
+    "Aylmer Lake"
+   ],
+   [
+    "Contwoyto Lake"
+   ],
+   [
+    "Lake Saint Pierre",
+    "Lac Saint Pierre",
+    "Lac Saint-Pierre",
+    "Lake Saint-Pierre",
+    "Lake St. Pierre"
+   ],
+   [
+    "Robert-Bourassa Reservoir"
+   ],
+   [
+    "Sipiwesk Lake"
+   ],
+   [
+    "Tŝilhqox Biny",
+    "Chilko Lake"
+   ],
+   [
+    "Berg Lake"
+   ],
+   [
+    "Colville Lake"
+   ],
+   [
+    "Pink Lake",
+    "Lac Pink"
+   ],
+   [
+    "Ashuanipi Lake"
+   ],
+   [
+    "Hottah Lake",
+    "Hottah"
+   ],
+   [
+    "Lac des Bois"
+   ],
+   [
+    "Tathlina Lake"
+   ],
+   [
+    "Cross Lake"
+   ],
+   [
+    "Lac Albanel"
+   ],
+   [
+    "Kinbasket Lake",
+    "Kinbasket Reservoir"
+   ],
+   [
+    "Black Lake"
+   ],
+   [
+    "Kusawa Lake"
+   ],
+   [
+    "Primrose Lake"
+   ],
+   [
+    "Lake St. Joseph"
+   ],
+   [
+    "Lac Payne"
+   ],
+   [
+    "Doré Lake",
+    "Dore Lake"
+   ],
+   [
+    "Point Lake"
+   ],
+   [
+    "Atikonak Lake",
+    "Lac Aticonac"
+   ],
+   [
+    "Utikuma Lake"
+   ],
+   [
+    "Lac Evans"
+   ],
+   [
+    "Frobisher Lake",
+    "Frobisher"
+   ],
+   [
+    "Wabamun Lake"
+   ],
+   [
+    "Garry Lake"
+   ],
+   [
+    "Lac Mégantic",
+    "Lake Megantic"
+   ],
+   [
+    "Aishihik Lake"
+   ],
+   [
+    "Great Central Lake"
+   ],
+   [
+    "Kalamalka Lake"
+   ],
+   [
+    "Emerald Lake"
+   ],
+   [
+    "Rice Lake"
+   ],
+   [
+    "Wholdaia Lake"
+   ],
+   [
+    "MacKay Lake"
+   ],
+   [
+    "Pinehouse Lake"
+   ],
+   [
+    "Lake Ainslie"
+   ],
+   [
+    "Lac de Gras"
+   ],
+   [
+    "Calling Lake"
+   ],
+   [
+    "Selwyn Lake"
+   ]
+  ],
+  "Name a river in Spain": [
+   [
+    "Tagus",
+    "Tagus River",
+    "Tajo",
+    "Tajo River",
+    "Tejo"
+   ],
+   [
+    "Ebro"
+   ],
+   [
+    "Douro",
+    "Douro River",
+    "Duero",
+    "Duero River"
+   ],
+   [
+    "Garonne",
+    "Garonne river"
+   ],
+   [
+    "Guadalquivir",
+    "Baetis river"
+   ],
+   [
+    "Guadiana",
+    "Guadiana River"
+   ],
+   [
+    "Minho River",
+    "Minho",
+    "Rio Minho",
+    "Río Miño"
+   ],
+   [
+    "Segura",
+    "Río Segura"
+   ],
+   [
+    "Aragón",
+    "Aragon"
+   ],
+   [
+    "Segre",
+    "Sicoris"
+   ],
+   [
+    "Gran Valira"
+   ],
+   [
+    "Júcar",
+    "Júcar river"
+   ],
+   [
+    "Turia"
+   ],
+   [
+    "Pisuerga River"
+   ],
+   [
+    "Genil",
+    "Genil River"
+   ],
+   [
+    "Jarama"
+   ],
+   [
+    "Manzanares"
+   ],
+   [
+    "Bidasoa"
+   ],
+   [
+    "Tinto River",
+    "Luxia",
+    "River Tinto"
+   ],
+   [
+    "Ter",
+    "El Ter"
+   ],
+   [
+    "Silis"
+   ],
+   [
+    "Guadalete"
+   ],
+   [
+    "Besòs",
+    "riu Besòs"
+   ],
+   [
+    "Nervión",
+    "Nervion"
+   ],
+   [
+    "Esla",
+    "river Esla"
+   ],
+   [
+    "Tormes",
+    "river Tormes"
+   ],
+   [
+    "Alagón River",
+    "Alagon River"
+   ],
+   [
+    "Arga"
+   ],
+   [
+    "Tâmega River",
+    "Tamega River"
+   ],
+   [
+    "Jalón River",
+    "Jalon",
+    "Jalón",
+    "Rio Jalon",
+    "Río Jalón"
+   ],
+   [
+    "Cinca River"
+   ],
+   [
+    "Urumea River"
+   ],
+   [
+    "Águeda River"
+   ],
+   [
+    "Nalón",
+    "Nalon"
+   ],
+   [
+    "Guadalhorce"
+   ],
+   [
+    "Odiel"
+   ],
+   [
+    "Gállego",
+    "Gallego"
+   ],
+   [
+    "Alberche"
+   ],
+   [
+    "Guadalope"
+   ],
+   [
+    "Deva"
+   ],
+   [
+    "Navia"
+   ],
+   [
+    "Darro"
+   ],
+   [
+    "Carrión River",
+    "Carrion river"
+   ],
+   [
+    "Henares river"
+   ],
+   [
+    "Ibaizabal"
+   ],
+   [
+    "Avia",
+    "Avia River"
+   ],
+   [
+    "Ulla"
+   ],
+   [
+    "Arlanzón River",
+    "Arlanzon river"
+   ],
+   [
+    "Tiétar",
+    "Tietar"
+   ],
+   [
+    "Tambre River"
+   ],
+   [
+    "Lozoya"
+   ],
+   [
+    "Sella",
+    "Rio Sella",
+    "Río Sella"
+   ],
+   [
+    "Urola"
+   ],
+   [
+    "Cares"
+   ],
+   [
+    "Tajuña",
+    "Tajuña river"
+   ],
+   [
+    "Guadalmedina"
+   ],
+   [
+    "Oria"
+   ],
+   [
+    "Ega river",
+    "Ega"
+   ],
+   [
+    "Adaja river"
+   ],
+   [
+    "Tirón River",
+    "Tiron River"
+   ],
+   [
+    "Lérez River",
+    "Lerez river"
+   ],
+   [
+    "Pas",
+    "Pas River"
+   ],
+   [
+    "Zújar River",
+    "Zujar River"
+   ],
+   [
+    "Cadagua"
+   ],
+   [
+    "Guadaíra",
+    "Guadaira"
+   ],
+   [
+    "Arlanza River"
+   ],
+   [
+    "Záncara",
+    "Zancara"
+   ],
+   [
+    "Guadiaro"
+   ],
+   [
+    "Cea River"
+   ],
+   [
+    "Mijares River",
+    "Mijares"
+   ],
+   [
+    "Guadalentín",
+    "Guadalentin"
+   ],
+   [
+    "Asón River",
+    "Ason",
+    "Asón",
+    "Ason River"
+   ],
+   [
+    "Deba River"
+   ],
+   [
+    "Guadarrama River"
+   ],
+   [
+    "Jiloca"
+   ],
+   [
+    "Matarranya River",
+    "El Matarranya"
+   ],
+   [
+    "Narcea"
+   ],
+   [
+    "Guadalupe River"
+   ],
+   [
+    "Cidacos",
+    "Cidacos River"
+   ],
+   [
+    "Guadiamar"
+   ],
+   [
+    "Órbigo River",
+    "Orbigo River"
+   ],
+   [
+    "Duratón river",
+    "Duraton river"
+   ],
+   [
+    "Eresma",
+    "Eresma River"
+   ],
+   [
+    "Cigüela"
+   ],
+   [
+    "Cabriel",
+    "Cabriol"
+   ],
+   [
+    "Nivelle"
+   ],
+   [
+    "Zadorra"
+   ],
+   [
+    "Najerilla"
+   ],
+   [
+    "Esgueva River"
+   ],
+   [
+    "Huerva River"
+   ],
+   [
+    "Ardila River"
+   ],
+   [
+    "Miera River"
+   ],
+   [
+    "Saja"
+   ],
+   [
+    "Ésera",
+    "Esera"
+   ],
+   [
+    "Alcanadre"
+   ],
+   [
+    "Isábena",
+    "Isabena"
+   ],
+   [
+    "Guadiana Menor"
+   ],
+   [
+    "Oja"
+   ],
+   [
+    "Río de Oro",
+    "Rio de Oro"
+   ],
+   [
+    "Sar River"
+   ],
+   [
+    "Jabalón",
+    "Jabalon",
+    "Jabalon River",
+    "Jabalón River",
+    "river Jabalon"
+   ],
+   [
+    "Guadalfeo"
+   ],
+   [
+    "Alfambra"
+   ],
+   [
+    "Alhama"
+   ],
+   [
+    "Anllóns",
+    "Anllons"
+   ],
+   [
+    "Jerte River"
+   ],
+   [
+    "Guadalimar",
+    "rio Guadalimar",
+    "río Guadalimar"
+   ],
+   [
+    "Trabancos"
+   ],
+   [
+    "Bernesga River"
+   ],
+   [
+    "Huebra",
+    "river Huebra"
+   ],
+   [
+    "Matachel"
+   ],
+   [
+    "Vinalopó",
+    "Vinalopo"
+   ],
+   [
+    "Irati River"
+   ],
+   [
+    "Almanzora",
+    "Rio Almanzora"
+   ],
+   [
+    "Mula"
+   ],
+   [
+    "Andarax"
+   ],
+   [
+    "Almonte"
+   ],
+   [
+    "Valderaduey",
+    "Valderaduey River"
+   ],
+   [
+    "Xallas"
+   ],
+   [
+    "Sénia river"
+   ],
+   [
+    "Nora"
+   ],
+   [
+    "Mundo"
+   ],
+   [
+    "Magro River",
+    "Rio Magre"
+   ],
+   [
+    "Piedra river"
+   ],
+   [
+    "Bergantes",
+    "Río Bergantes"
+   ],
+   [
+    "Leza River"
+   ],
+   [
+    "Zapardiel River"
+   ],
+   [
+    "Sabor river"
+   ],
+   [
+    "Eume River"
+   ],
+   [
+    "Neira"
+   ],
+   [
+    "Guadalevín",
+    "Guadalevin"
+   ],
+   [
+    "Arenteiro",
+    "Arenteiro River"
+   ],
+   [
+    "Nela River"
+   ],
+   [
+    "Huécar",
+    "Huecar"
+   ],
+   [
+    "Aller"
+   ],
+   [
+    "Queiles"
+   ],
+   [
+    "Ara River"
+   ],
+   [
+    "Pisueña"
+   ],
+   [
+    "Tera River"
+   ],
+   [
+    "Serpis"
+   ],
+   [
+    "Ibias",
+    "Rio Ibias",
+    "Río Ibias"
+   ],
+   [
+    "Dobra"
+   ],
+   [
+    "Trevélez",
+    "Trevelez"
+   ],
+   [
+    "Río Vero"
+   ],
+   [
+    "Arandilla"
+   ],
+   [
+    "Oiartzun",
+    "Oiartzun River"
+   ],
+   [
+    "Artibai"
+   ],
+   [
+    "Aranda river"
+   ],
+   [
+    "Arnego"
+   ],
+   [
+    "Ambroz"
+   ],
+   [
+    "Carol",
+    "Riu de Querol"
+   ],
+   [
+    "Verdugo River",
+    "Rio Verdugo"
+   ],
+   [
+    "Iregua",
+    "Iregua River"
+   ],
+   [
+    "Odra"
+   ],
+   [
+    "Besaya River"
+   ],
+   [
+    "Caudal"
+   ],
+   [
+    "Tea river"
+   ]
   ]
  },
  "answers": {
