@@ -1542,13 +1542,6 @@
     "Argus retinal prosthesis"
    ],
    [
-    "Drug delivery",
-    "Drug delivery device",
-    "Controlled drug delivery",
-    "Therapeutic delivery",
-    "Novel drug delivery system"
-   ],
-   [
     "Dental instrument",
     "Dental tools",
     "Dental armamentarium",
@@ -1601,12 +1594,6 @@
    ],
    [
     "Hybrid operating room"
-   ],
-   [
-    "Flow injection analysis"
-   ],
-   [
-    "Artificial urinary sphincter"
    ],
    [
     "Fetoscopy",
@@ -1740,11 +1727,6 @@
     "Cryolathe"
    ],
    [
-    "Automated tissue image analysis",
-    "Automated tissue image systems",
-    "Histopathology image analysis"
-   ],
-   [
     "Esophageal doppler",
     "Esophogeal doppler"
    ],
@@ -1839,7 +1821,6 @@
    [
     "Speculum",
     "Surgical speculum",
-    "Anal speculum",
     "In spec",
     "Eyelid speculum"
    ],
@@ -2119,13 +2100,6 @@
     "Prosorba column"
    ],
    [
-    "Urine collection device",
-    "Stadium buddy",
-    "Piddle pack",
-    "Stadium pal",
-    "External urine collection device"
-   ],
-   [
     "Sensitive skin",
     "Sensate skin"
    ],
@@ -2296,19 +2270,10 @@
     "Ceiling lift"
    ],
    [
-    "Urinal",
-    "Urine bottle",
-    "Male urinal",
-    "Portable urinal"
-   ],
-   [
     "Suzuki frame"
    ],
    [
     "Standing wheelchair"
-   ],
-   [
-    "Tube stripper"
    ],
    [
     "Rhinoscope",
@@ -2452,11 +2417,6 @@
     "Syringe dead space"
    ],
    [
-    "Rectal dilator",
-    "Stretchable anus",
-    "Anal dilator"
-   ],
-   [
     "Liftware",
     "Liftware spoon"
    ],
@@ -2491,9 +2451,6 @@
    ],
    [
     "Rheotrauma"
-   ],
-   [
-    "Microneedle drug delivery"
    ],
    [
     "Weighted blanket",
@@ -5316,13 +5273,6 @@
    [
     "Groupset",
     "Grouppo"
-   ],
-   [
-    "Lugged steel frame construction",
-    "Lugged steel",
-    "Butted tubing",
-    "Seat lug",
-    "Lugged joint"
    ],
    [
     "Electronic gear-shifting system",
@@ -9438,13 +9388,6 @@
   ],
   "Name something you wear on your feet": [
    [
-    "Shoe size",
-    "Shoe wide",
-    "Shoe width",
-    "Foot wide",
-    "Foot width"
-   ],
-   [
     "Shoe",
     "Shoes",
     "Custom insoles",
@@ -9469,13 +9412,6 @@
     "Cloggs",
     "Wooden shoes",
     "Takunya"
-   ],
-   [
-    "Shoemaking",
-    "Shoe shop",
-    "Shoe maker",
-    "Cobbling",
-    "Bootmaker"
    ],
    [
     "Snowshoe",
@@ -9509,10 +9445,6 @@
     "Steel-toed boots"
    ],
    [
-    "Drinking from shoes",
-    "Shoey"
-   ],
-   [
     "Stilts",
     "Stilt walking",
     "Stiltwalker",
@@ -9542,24 +9474,11 @@
     "Athletic shoe"
    ],
    [
-    "Toe cleavage"
-   ],
-   [
     "Träskor"
    ],
    [
     "Turkish clogs",
     "Nalins"
-   ],
-   [
-    "Blake construction",
-    "Blake stitch"
-   ],
-   [
-    "Abandoned footwear",
-    "Old boot",
-    "Abandoned shoe",
-    "Abandoned shoes"
    ],
    [
     "Ciocia",
@@ -9574,9 +9493,6 @@
    [
     "Cantabrian albarcas",
     "Albarca"
-   ],
-   [
-    "Forensic footwear evidence"
    ],
    [
     "Hwahyejang",
@@ -9604,7 +9520,6 @@
   "Name something you find in a gym": [
    [
     "Pole dance",
-    "Stripper pole",
     "Pole dancing",
     "Dance pole",
     "Pole dancer"
@@ -10950,20 +10865,11 @@
     "Piniata"
    ],
    [
-    "Strip game",
-    "Strippoker",
-    "Stripping game"
-   ],
-   [
     "Charades",
     "Sharayds",
     "Acting charades",
     "Acted charades",
     "Dumb charades"
-   ],
-   [
-    "Seven minutes in heaven",
-    "7 minutes in heaven"
    ],
    [
     "Dixit"
@@ -11000,7 +10906,6 @@
    ],
    [
     "Truth or dare?",
-    "Strip or dare",
     "The truth game"
    ],
    [
@@ -11008,14 +10913,6 @@
    ],
    [
     "Dobble"
-   ],
-   [
-    "Poor pussy"
-   ],
-   [
-    "Fuck, marry, kill",
-    "Kiss marry kill",
-    "Marry, boff, kill"
    ],
    [
     "Limbo",
@@ -11028,9 +10925,6 @@
    ],
    [
     "Pass the parcel"
-   ],
-   [
-    "Gay chicken"
    ],
    [
     "Wink murder",
@@ -11053,9 +10947,6 @@
    ],
    [
     "Anomia"
-   ],
-   [
-    "Smash or pass?"
    ],
    [
     "Musical chairs",
@@ -11703,11 +11594,6 @@
     "Hair removal creams"
    ],
    [
-    "Shit stick",
-    "Chuugi",
-    "Chūgi"
-   ],
-   [
     "Washcloth",
     "Wash rag"
    ],
@@ -11891,9 +11777,6 @@
    ],
    [
     "Fufu machine"
-   ],
-   [
-    "Appliance recycling"
    ],
    [
     "Manual vacuum cleaner"

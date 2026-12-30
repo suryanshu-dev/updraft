@@ -1,5 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import GROWN from '../src/grown.json' with { type: 'json' }
+import { ADULT } from '../scripts/clean.mjs'
 import { PROMPTS, match, lift, deal, ROUNDS, TOP_KM } from '../src/game.js'
 
 const p = ask => PROMPTS.find(p => p.ask.includes(ask))
@@ -37,4 +39,7 @@ test('a flight has six different prompts and skips recent ones', () => {
     assert.ok(legs.every(a => !seen.includes(a)))
     seen = [...legs, ...seen].slice(0, 60)
   }
+})
+test('answers added by the background job are fit for a family game', () => {
+  for (const [q, list] of [...Object.entries(GROWN.questions), ...Object.entries(GROWN.answers)]) for (const name of list.flat()) assert.ok(!ADULT.test(name), `${q}: ${name}`)
 })
