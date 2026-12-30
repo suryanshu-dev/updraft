@@ -62899,6 +62899,365 @@
    [
     "jutsu"
    ]
+  ],
+  "Name a museum in China": [
+   [
+    "Forbidden City",
+    "Imperial Palace",
+    "Gugong",
+    "Zijin Cheng"
+   ],
+   [
+    "Terracotta Army",
+    "Terracotta warriors",
+    "mausoleum of Emperor Qin Shihuang"
+   ],
+   [
+    "National Museum of China"
+   ],
+   [
+    "Shanghai Museum"
+   ],
+   [
+    "Hong Kong Museum of Art",
+    "hkmoa"
+   ],
+   [
+    "The Palace Museum",
+    "Palace Museum",
+    "Collections of the Palace Museum",
+    "Gu gong bo wu yuan"
+   ],
+   [
+    "Capital Museum"
+   ],
+   [
+    "National Art Museum of China"
+   ],
+   [
+    "Daming Palace",
+    "Site of Daming Palace"
+   ],
+   [
+    "Nanjing Museum"
+   ],
+   [
+    "Presidential Palace of Nanjing"
+   ],
+   [
+    "Minsk"
+   ],
+   [
+    "Macao Science Center"
+   ],
+   [
+    "China Art Museum",
+    "China Art Palace"
+   ],
+   [
+    "Hong Kong Space Museum"
+   ],
+   [
+    "Hong Kong Heritage Museum"
+   ],
+   [
+    "Geological Museum of China"
+   ],
+   [
+    "Hong Kong Museum of History",
+    "Museum of History"
+   ],
+   [
+    "Flagstaff House",
+    "Museum of Tea Ware"
+   ],
+   [
+    "China National Tea Museum"
+   ],
+   [
+    "Ningbo Museum",
+    "Yinzhou Museum"
+   ],
+   [
+    "Hong Kong Railway Museum"
+   ],
+   [
+    "Suzhou Museum",
+    "Sūzhōu Bówùguǎn"
+   ],
+   [
+    "Hunan Museum",
+    "Hunan Provincial Museum"
+   ],
+   [
+    "Hong Kong Science Museum",
+    "hk.science.museum"
+   ],
+   [
+    "Museum of Macau"
+   ],
+   [
+    "Shaanxi History Museum"
+   ],
+   [
+    "Wanping Fortress"
+   ],
+   [
+    "Madame Tussauds Hong Kong"
+   ],
+   [
+    "China Railway Museum"
+   ],
+   [
+    "Du Fu Thatched Cottage",
+    "Du Fu Thatched Cottage in Chengdu"
+   ],
+   [
+    "Shanghai Jewish Refugees Museum",
+    "Ohel Moshe",
+    "Ohel Moshe Synagogue"
+   ],
+   [
+    "Shanghai Art Museum"
+   ],
+   [
+    "Paleozoological Museum of China"
+   ],
+   [
+    "Henan Museum"
+   ],
+   [
+    "Tibet Museum"
+   ],
+   [
+    "Shanghai Natural History Museum"
+   ],
+   [
+    "Chinese Aviation Museum"
+   ],
+   [
+    "Three Gorges Museum"
+   ],
+   [
+    "Shanghai Planetarium"
+   ]
+  ],
+  "Name a space telescope": [
+   [
+    "Hubble Space Telescope",
+    "Large Space Telescope"
+   ],
+   [
+    "James Webb Space Telescope",
+    "Webb Space Telescope",
+    "Webb Telescope"
+   ],
+   [
+    "Kepler Space Telescope",
+    "Kepler Space Observatory"
+   ],
+   [
+    "Spitzer Space Telescope",
+    "Space Infrared Telescope Facility"
+   ],
+   [
+    "Chandra X-ray Observatory"
+   ],
+   [
+    "Herschel Space Observatory",
+    "Herschel"
+   ],
+   [
+    "Gaia"
+   ],
+   [
+    "Nancy Grace Roman Space Telescope",
+    "Joint Dark Energy Mission",
+    "NGR Space Telescope",
+    "Roman Observatory",
+    "Roman Space Telescope"
+   ],
+   [
+    "Hipparcos"
+   ],
+   [
+    "Planck"
+   ],
+   [
+    "Compton Gamma Ray Observatory",
+    "Compton Observatory",
+    "Gammy Ray Observatory"
+   ],
+   [
+    "Cosmic Background Explorer"
+   ],
+   [
+    "Euclid",
+    "Dark Universe Explorer",
+    "Euclid ESA",
+    "Euclid telescope"
+   ],
+   [
+    "Neil Gehrels Swift Observatory",
+    "Swift",
+    "Swift Gamma-ray Burst Mission"
+   ],
+   [
+    "Fermi Gamma-ray Space Telescope",
+    "Fermi"
+   ],
+   [
+    "XMM-Newton",
+    "X-ray Multi-Mirror Newton"
+   ],
+   [
+    "Spektr-R",
+    "RadioAstron"
+   ],
+   [
+    "Infrared Space Observatory"
+   ],
+   [
+    "Astrosat"
+   ],
+   [
+    "Uhuru"
+   ],
+   [
+    "Advanced Composition Explorer"
+   ],
+   [
+    "Akari"
+   ],
+   [
+    "Astron"
+   ],
+   [
+    "Spektr-RG",
+    "Spectrum-X-Gamma",
+    "Spectrum-Röntgen-Gamma"
+   ],
+   [
+    "Yohkoh",
+    "Solar-A"
+   ],
+   [
+    "Einstein Observatory"
+   ],
+   [
+    "Hinode",
+    "Solar-B"
+   ],
+   [
+    "BeppoSAX",
+    "BeppoSAX X-ray satellite"
+   ],
+   [
+    "Terrestrial Planet Finder"
+   ],
+   [
+    "Suzaku"
+   ],
+   [
+    "Hitomi",
+    "NeXT",
+    "New X-ray Telescope"
+   ],
+   [
+    "Astronomical Netherland Satellite"
+   ],
+   [
+    "Orbiting Astronomical Observatory"
+   ],
+   [
+    "Orbiting Solar Observatory"
+   ],
+   [
+    "SPHEREx"
+   ],
+   [
+    "Rossi X-ray Timing Explorer"
+   ],
+   [
+    "Solar Maximum Mission",
+    "Solar Maximum Mission Satellite",
+    "SolarMax"
+   ],
+   [
+    "Extreme Ultraviolet Explorer"
+   ],
+   [
+    "Granat"
+   ],
+   [
+    "Tenma",
+    "Tenma X-ray Satellite Mission"
+   ],
+   [
+    "SIM Lite Astrometric Observatory",
+    "SIM PlanetQuest",
+    "Space Interferometry Mission"
+   ],
+   [
+    "Wide-Field Infrared Explorer"
+   ],
+   [
+    "Xuntian",
+    "Chinese Survey Space Telescope"
+   ],
+   [
+    "Hinotori"
+   ],
+   [
+    "Ginga"
+   ],
+   [
+    "Odin"
+   ],
+   [
+    "Koronas-Foton",
+    "Coronas",
+    "Koronas"
+   ],
+   [
+    "Hisaki"
+   ],
+   [
+    "Hakucho"
+   ],
+   [
+    "Dark Matter Particle Explorer",
+    "Wukong"
+   ],
+   [
+    "Einstein Probe",
+    "Aiyinsitan Tanzhen",
+    "Einstein Tanzhen"
+   ],
+   [
+    "European Retrievable Carrier"
+   ],
+   [
+    "Gamma observatory",
+    "Gamma",
+    "Gamma-ray observatory"
+   ],
+   [
+    "Hard X-ray Modulation Telescope",
+    "Insight-HXMT"
+   ],
+   [
+    "Space Variable Objects Monitor"
+   ],
+   [
+    "Habitable Worlds Observatory"
+   ],
+   [
+    "Digitized Sky Survey"
+   ],
+   [
+    "Midcourse Space Experiment"
+   ]
   ]
  },
  "answers": {
