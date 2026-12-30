@@ -3173,6 +3173,740 @@
    [
     "Antisuperstition"
    ]
+  ],
+  "Name a street food": [
+   [
+    "Raclette",
+    "Raclette mix",
+    "Raclette seasoning"
+   ],
+   [
+    "Tamale",
+    "Tamal de olla",
+    "Tomale",
+    "Zacahuil",
+    "Tamal"
+   ],
+   [
+    "Shawarma",
+    "Shwarma",
+    "Schwarma",
+    "Shoarma",
+    "Shawerma"
+   ],
+   [
+    "Dim sum",
+    "Dianxin",
+    "Deem sim",
+    "Tim-sam",
+    "Tim-sum"
+   ],
+   [
+    "Sandwich",
+    "Sandwitch",
+    "Sammich",
+    "Sarnie",
+    "Food sandwich"
+   ],
+   [
+    "Doner kebab",
+    "Döner kebap",
+    "Döner",
+    "Donner kebab",
+    "Doener kebab"
+   ],
+   [
+    "Poutine",
+    "Chips, cheese and gravy",
+    "Poutinerie",
+    "Poutineries"
+   ],
+   [
+    "Falafel",
+    "Felafel",
+    "Falafil",
+    "Filafel",
+    "Falavel"
+   ],
+   [
+    "Bagel",
+    "Beigel",
+    "Beygl",
+    "Salt bagel",
+    "Water bagel"
+   ],
+   [
+    "Pretzel",
+    "Bretzel",
+    "Brezel",
+    "Brezn",
+    "Soft pretzel"
+   ],
+   [
+    "Pilaf",
+    "Perloo",
+    "Pilau",
+    "Plov",
+    "Pullao"
+   ],
+   [
+    "Pad thai",
+    "Paht thai"
+   ],
+   [
+    "Kebab",
+    "Kabob",
+    "Kebap",
+    "Kebob",
+    "Kabab"
+   ],
+   [
+    "Pasty",
+    "Cornish pastie",
+    "Cornish pasties",
+    "Tiddy oggy",
+    "Tiddy oggin"
+   ],
+   [
+    "Taco",
+    "Spicy taco",
+    "Soft taco",
+    "Breakfast taco",
+    "Chicken soft tacos"
+   ],
+   [
+    "Enchilada",
+    "Enchillada",
+    "Enchilada suiza",
+    "Pineapple enchiladas",
+    "Enmolada"
+   ],
+   [
+    "Fried chicken",
+    "Southern fried",
+    "Southern fried chicken",
+    "Deep-fried chicken",
+    "Fried chicken steak"
+   ],
+   [
+    "Burrito",
+    "Timeline of the burrito",
+    "California burrito",
+    "Bean burrito",
+    "Burrito bowl"
+   ],
+   [
+    "Panipuri",
+    "Golgappa",
+    "Foochka",
+    "Gupchup",
+    "Phuchka"
+   ],
+   [
+    "Pirozhki",
+    "Piroshki",
+    "Pyrizhky",
+    "Pierozhki",
+    "Piroshky"
+   ],
+   [
+    "Crêpe",
+    "Mille crêpe",
+    "Mirucurepu",
+    "Crêperie",
+    "Panqueque"
+   ],
+   [
+    "Arepa",
+    "Arepas colombianas",
+    "Arepuela",
+    "Masarepa",
+    "Masa de arepa"
+   ],
+   [
+    "Khachapuri",
+    "Khachapouri",
+    "Kachapouri",
+    "Ossuri khachapuri",
+    "Ajarski"
+   ],
+   [
+    "Chimichanga",
+    "Chivichanga",
+    "Chimmy chonga",
+    "Chimychonga",
+    "Chimichunga"
+   ],
+   [
+    "Knish",
+    "Kinish"
+   ],
+   [
+    "Kibbeh",
+    "Kibbe",
+    "Kebbeh",
+    "Içli köfte",
+    "Kubba"
+   ],
+   [
+    "Satay",
+    "Sate",
+    "Sateh",
+    "Chicken satay",
+    "Sate ponorogo"
+   ],
+   [
+    "Currywurst",
+    "Curryworst"
+   ],
+   [
+    "Quesadilla",
+    "Cheese tortilla",
+    "Quesedilla",
+    "Cuesadilla",
+    "Pizzadilla"
+   ],
+   [
+    "Laksa",
+    "Penang laksa",
+    "Le sha",
+    "Assam laksa",
+    "Asam laksa"
+   ],
+   [
+    "French tacos",
+    "Tacos à la française",
+    "Tacos français",
+    "Tacos lyonnais",
+    "Lyonese tacos"
+   ],
+   [
+    "Meat pie",
+    "Meat pies",
+    "Kreatopita"
+   ],
+   [
+    "Cockle",
+    "Cardiidae",
+    "Lymnocardiidae",
+    "Cardiacea",
+    "Cardiids"
+   ],
+   [
+    "Sicilian pizza",
+    "Sicilian-style pizza",
+    "Sfinciuni",
+    "Sfincione",
+    "Sfizione"
+   ],
+   [
+    "Souvlaki",
+    "Soulvaki",
+    "Souvlakia",
+    "Suvlaki"
+   ],
+   [
+    "Bunny chow"
+   ],
+   [
+    "Lángos",
+    "Languš",
+    "Langosh",
+    "Langoși"
+   ],
+   [
+    "Shashlik",
+    "Shashlyk",
+    "Şışlıq",
+    "Sisliq",
+    "Shishlyk"
+   ],
+   [
+    "Phat kaphrao",
+    "Pad kra pow",
+    "Pad gaprao",
+    "Pad kra pao",
+    "Pad kaprow"
+   ],
+   [
+    "Fritter",
+    "Pineapple fritter",
+    "Apple fritter",
+    "Fritter roll",
+    "Cucur"
+   ],
+   [
+    "Taquito",
+    "Flauta",
+    "Rolled taco",
+    "Tacos dorados"
+   ],
+   [
+    "Kapsalon"
+   ],
+   [
+    "Coxinha"
+   ],
+   [
+    "Chebureki",
+    "Cheburek",
+    "Çiğ börek",
+    "Çibörek",
+    "Çiberek"
+   ],
+   [
+    "Haleem",
+    "Karachi haleem"
+   ],
+   [
+    "Doubles",
+    "Doubles with slight"
+   ],
+   [
+    "Seattle-style hot dog",
+    "Seattle dog",
+    "Seattle hot dog"
+   ],
+   [
+    "Quail eggs"
+   ],
+   [
+    "Shaved ice",
+    "Granizado",
+    "Raspados",
+    "Raspao",
+    "Ice shavings"
+   ],
+   [
+    "Fish ball",
+    "Prawn ball",
+    "Shrimp ball",
+    "Swedish fish ball",
+    "Thai fish balls"
+   ],
+   [
+    "Finger food"
+   ],
+   [
+    "Food truck",
+    "Lunch truck",
+    "Roach coach",
+    "Taco truck",
+    "Burger vans"
+   ],
+   [
+    "Jerusalem ka'ak",
+    "Jerusalem bagel"
+   ],
+   [
+    "Sabich",
+    "Sabikh",
+    "Sabeeh",
+    "Sabich salad"
+   ],
+   [
+    "Zapiekanka",
+    "Zapiekanki"
+   ],
+   [
+    "Samsa",
+    "Somsa",
+    "Samsy"
+   ],
+   [
+    "Bublik",
+    "Baranka"
+   ],
+   [
+    "Egg waffle",
+    "Gaidanchai",
+    "Eggies",
+    "Gai daan jai",
+    "Eggettes"
+   ],
+   [
+    "Pizza al taglio",
+    "Al taglio"
+   ],
+   [
+    "Acarajé"
+   ],
+   [
+    "Akara"
+   ],
+   [
+    "Bandung",
+    "Sirap bandung",
+    "Air bandung",
+    "Rose syrup drink"
+   ],
+   [
+    "Fried plantain",
+    "Aloco",
+    "Alloco",
+    "Hot plantain crisps",
+    "Aloko"
+   ],
+   [
+    "Jambon"
+   ],
+   [
+    "Pepián"
+   ],
+   [
+    "Jokbal"
+   ],
+   [
+    "Obwarzanek krakowski",
+    "Obwarzanek",
+    "Obwarzanki",
+    "Obarzanek krakowski",
+    "Obwarzanki krakowskie"
+   ],
+   [
+    "Esquites",
+    "Elote en vaso",
+    "Vasolote",
+    "Trolelotes"
+   ],
+   [
+    "Salchipapa"
+   ],
+   [
+    "Sfenj",
+    "Sfinj",
+    "Khfaf",
+    "Sfinge"
+   ],
+   [
+    "Danbing",
+    "Egg pancake",
+    "Rolled egg crepe"
+   ],
+   [
+    "Panuozzo"
+   ],
+   [
+    "Pie floater",
+    "Pea floater"
+   ],
+   [
+    "Chicken fillet roll"
+   ],
+   [
+    "Kathi roll",
+    "The kathi's",
+    "Kathi kebab",
+    "Kati roll"
+   ],
+   [
+    "Pizza by the slice",
+    "Pizza slice"
+   ],
+   [
+    "Jerusalem mixed grill"
+   ],
+   [
+    "Anticucho",
+    "Anticuchos de corazón"
+   ],
+   [
+    "Rolex"
+   ],
+   [
+    "Bubur cha cha",
+    "Dubo jiajie"
+   ],
+   [
+    "Salteña",
+    "Saltenha"
+   ],
+   [
+    "Nam khao",
+    "Nam kao tod",
+    "Naem khao thawt",
+    "Nem khao",
+    "Naem khao"
+   ],
+   [
+    "Smažený sýr",
+    "Vyprážaný syr"
+   ],
+   [
+    "Pepito"
+   ],
+   [
+    "Dal puri",
+    "Dhalpuri"
+   ],
+   [
+    "Vietnamese noodles"
+   ],
+   [
+    "Korean taco",
+    "Kimchi taco",
+    "Kimchi burrito"
+   ],
+   [
+    "Plăcintă",
+    "Blachinda",
+    "Plachinda",
+    "Blachindla",
+    "Placinte"
+   ],
+   [
+    "Taco stand",
+    "Taquería",
+    "Tacquerias",
+    "Taco cart"
+   ],
+   [
+    "Manapua"
+   ],
+   [
+    "Carinderia",
+    "Karinderya",
+    "Turo-turo"
+   ],
+   [
+    "Lok-lok"
+   ],
+   [
+    "Hot dog cart"
+   ],
+   [
+    "Soda gembira"
+   ],
+   [
+    "Picarones",
+    "Picarón"
+   ],
+   [
+    "Peremech",
+    "Belyash",
+    "Belyashi",
+    "Beliashi"
+   ],
+   [
+    "Karantika",
+    "Karantita"
+   ],
+   [
+    "Haitian patty"
+   ],
+   [
+    "Bake and shark"
+   ],
+   [
+    "Pinchitos",
+    "Pinchos morunos"
+   ],
+   [
+    "Khao kha mu",
+    "Kha mu"
+   ],
+   [
+    "Hot dog stand",
+    "Hot dog joint",
+    "Vending stand",
+    "Hot dog kiosk",
+    "Hot dog shop"
+   ],
+   [
+    "Kaassoufflé"
+   ],
+   [
+    "Bollo"
+   ],
+   [
+    "Imqaret",
+    "Mqaret",
+    "Maqrut"
+   ],
+   [
+    "Regional street food",
+    "Global street foods",
+    "Street food of dhaka",
+    "Filipino street food",
+    "Italian street food"
+   ],
+   [
+    "Spizzico"
+   ],
+   [
+    "Titaura"
+   ],
+   [
+    "Ta'ameya"
+   ],
+   [
+    "Fritay",
+    "Fritaille"
+   ],
+   [
+    "Curry mee",
+    "Curry laksa",
+    "Mi kari"
+   ],
+   [
+    "Galette-saucisse"
+   ],
+   [
+    "Kai yang",
+    "Peenk gai",
+    "Ping gai",
+    "Gai yang",
+    "Ping kai"
+   ],
+   [
+    "Hot butter cuttlefish"
+   ],
+   [
+    "Covrigi",
+    "Covrig"
+   ],
+   [
+    "Kyinkyinga",
+    "Cincinga"
+   ],
+   [
+    "Sweet corn arepa"
+   ],
+   [
+    "Khao kaeng",
+    "Khao gaeng",
+    "Khao rat kaeng",
+    "Khao rat gaeng"
+   ],
+   [
+    "Bondiola sandwich",
+    "Bondipan",
+    "Bondiola"
+   ],
+   [
+    "Dibi"
+   ],
+   [
+    "Papri chat",
+    "Paapri chaat",
+    "Papdi",
+    "Papri chaat",
+    "Papdi chaat"
+   ],
+   [
+    "Würstelstand",
+    "Wuerstelstand"
+   ],
+   [
+    "Alu chat",
+    "Aloo chaat",
+    "Aloo chat",
+    "Alu chaat"
+   ],
+   [
+    "Meat-free sausage roll",
+    "Vegan sausage roll",
+    "Vegetarian sausage roll",
+    "Veggie sausage roll"
+   ],
+   [
+    "Injo-gogi-bap"
+   ],
+   [
+    "Couque suisse"
+   ],
+   [
+    "Butifarra",
+    "Gutifarra"
+   ],
+   [
+    "Ginanggang",
+    "Saging ginanggang"
+   ],
+   [
+    "Ražnjići",
+    "Ražnjić",
+    "Ražniči"
+   ],
+   [
+    "Ice kenkey"
+   ],
+   [
+    "Pinasugbo",
+    "Consilva"
+   ],
+   [
+    "Hergma",
+    "Harqma"
+   ],
+   [
+    "Agidi",
+    "Akwapim",
+    "Nigerian corn pudding"
+   ],
+   [
+    "Khao mu daeng",
+    "Khao mu krop",
+    "Khao moo daeng",
+    "Khao moo dang",
+    "Mu daeng"
+   ],
+   [
+    "Ttongppang"
+   ],
+   [
+    "Sinalau",
+    "Sinalau bakas",
+    "Sinalau vogok",
+    "Sinalau wogok",
+    "Sinalau manuk"
+   ],
+   [
+    "Chola sandwich"
+   ],
+   [
+    "Kelewele"
+   ],
+   [
+    "Egg sausage"
+   ],
+   [
+    "Nilagang saging",
+    "Linung-ag nga saging",
+    "Nilung-ag nga saging",
+    "Boiled banana",
+    "Nilagang saba"
+   ],
+   [
+    "Tehane",
+    "Stuffed spleen",
+    "Tihane",
+    "Tihal"
+   ],
+   [
+    "Sfinz"
+   ],
+   [
+    "Seen savanh"
+   ],
+   [
+    "Brik danouni"
+   ],
+   [
+    "Sanguchería"
+   ],
+   [
+    "Puf böreği"
+   ],
+   [
+    "Vegan jambon"
+   ],
+   [
+    "Korean burrito"
+   ],
+   [
+    "Vegan chicken fillet roll"
+   ]
   ]
  },
  "answers": {
@@ -3254,6 +3988,86 @@
    ],
    [
     "lab assistant"
+   ],
+   [
+    "Private investigator",
+    "Private detective",
+    "Private investigation",
+    "Private dick",
+    "Inquiry agent"
+   ],
+   [
+    "Espionage",
+    "Spy",
+    "Spying",
+    "Secret agent",
+    "Intelligence agent"
+   ],
+   [
+    "Agent provocateur",
+    "Agents provocateur",
+    "Agent provacateur",
+    "Agent provocator",
+    "Inciting agent"
+   ],
+   [
+    "Provost",
+    "Military provost"
+   ],
+   [
+    "Conservation officer",
+    "Game warden",
+    "Wildlife officer",
+    "Forest warden"
+   ],
+   [
+    "Probation and parole officer",
+    "Parole officer",
+    "Probation officers"
+   ],
+   [
+    "Deputy",
+    "National deputy",
+    "Depute",
+    "Deputization"
+   ],
+   [
+    "Parking enforcement officer",
+    "Traffic warden",
+    "Meter maid",
+    "Parking attendant",
+    "Meter attendant"
+   ],
+   [
+    "Field training officer"
+   ],
+   [
+    "Community service officer"
+   ],
+   [
+    "Bylaw enforcement officer"
+   ],
+   [
+    "Field force",
+    "Police field force"
+   ],
+   [
+    "Homicide investigator",
+    "Homicide detective"
+   ],
+   [
+    "Protector"
+   ],
+   [
+    "Authorised officer",
+    "Authorized officer"
+   ],
+   [
+    "Tehwildar",
+    "Tahwildar"
+   ],
+   [
+    "Traffic homicide investigator"
    ]
   ],
   "Name something people are afraid of": [
